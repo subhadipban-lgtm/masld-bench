@@ -1,6 +1,7 @@
 # MASLD-Bench — authoritative analysis release
 
 **Release candidate:** `2026.11.10-eligible.1`  
+**Preprint:** [10.64898/2026.11.20.768002](https://doi.org/10.64898/2026.11.20.768002) (bioRxiv, v1, posted 2026-11-20)
 **Archival DOI:** [10.5281/zenodo.24373776](https://doi.org/10.5281/zenodo.24373776)  
 **Project page:** <https://subhadipban-lgtm.github.io/masld-bench/>  
 **Fine-tuned checkpoints:** <https://huggingface.co/Subhadip-igtm>  
@@ -12,6 +13,7 @@
 | Resource | Location | Contents |
 |---|---|---|
 | Code & aggregate export | [GitHub](https://github.com/subhadipban-lgtm/masld-bench) | analysis code, `results/eligible/`, tests, reproduction pipeline |
+| Preprint (bioRxiv) | [10.64898/2026.11.20.768002](https://doi.org/10.64898/2026.11.20.768002) | manuscript reporting the eligible-model tissue and cfRNA analysis |
 | Archival release (DOI) | [Zenodo 10.5281/zenodo.24373776](https://doi.org/10.5281/zenodo.24373776) | versioned snapshot of this release with file hashes |
 | Leaderboard & methods | [Project page](https://subhadipban-lgtm.github.io/masld-bench/) | eligible-roster leaderboard, methods, model status |
 | Fine-tuned checkpoints | [Hugging Face `Subhadip-igtm`](https://huggingface.co/Subhadip-igtm) | Qwen3 v6/v7 merged weights + LoRA adapters (exposed diagnostics) |

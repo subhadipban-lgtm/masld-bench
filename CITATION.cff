@@ -20,6 +20,9 @@ abstract: >-
   eligible tissue analysis.
 identifiers:
   - type: doi
+    value: 10.64898/2026.11.20.768002
+    description: bioRxiv preprint (v1), posted 2026-11-20
+  - type: doi
     value: 10.5281/zenodo.24373776
     description: Archival release on Zenodo (version DOI)
   - type: url
