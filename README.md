@@ -69,7 +69,10 @@ its `revision-analysis-summary.md`.
 - **Naming and prompting ablation.** Ensembl versus HGNC names crossed with 0-shot versus 5-shot, at
   2,048 tokens with schema-constrained answers. Three models complete the design on both tissue tasks.
   Naming changes answers model by model; five-shot prompting with cross-cohort exemplars lowers
-  performance in every model and task tested.
+  performance in every model and task tested. The 5-shot exemplar blocks shared only 4 of 200 panel
+  genes with the evaluation prompts and a different standardisation, so the same five exemplars were
+  re-rendered on the evaluation panel and recipe and re-run: the harm persists in all four cells, so
+  the effect is not an artifact of the exemplar construction.
 - **Fair-budget re-run.** Two current models re-run at 2,048 output tokens with reasoning disabled reach
   full valid coverage where the archived cells were truncated, and the conclusion does not change.
 - **Classical baseline on the identical representation.** Gradient boosting on the same frozen 200-gene

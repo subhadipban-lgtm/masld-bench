@@ -9,6 +9,11 @@
   significantly better than baseline, 4 worse on the paired interval.
 - Added the gene-naming by prompting ablation and the 2,048-token re-run of two current models with
   reasoning disabled.
+- Corrected the 5-shot arm after an external re-analysis of the archives: its exemplar blocks
+  shared only 4 of 200 panel genes with the evaluation prompts and a within-panel standardisation.
+  The same exemplars re-rendered on the evaluation representation (`ws4_aligned_*`) keep the
+  five-shot harm in all four cells re-run, so the prompting effect is not an artifact of the
+  exemplar construction.
 - `RELEASE_MANIFEST.json` and release `2026.11.10-eligible.1` are unchanged; these tables are additive.
 
 # Changelog
