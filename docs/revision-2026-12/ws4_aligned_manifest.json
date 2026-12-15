@@ -1,0 +1,85 @@
+{
+ "purpose": "5-shot arm with the exemplar representation aligned to the evaluation representation",
+ "seed": 20260929,
+ "exemplars_chosen": {
+  "F0": "440438.1.X_4",
+  "F1": "440484.1.X_4",
+  "F2": "440383.1.X_1",
+  "F3": "440377.1.X_1",
+  "F4": "440411.1.X_7"
+ },
+ "panel_genes_total": 200,
+ "panel_genes_resolved": 197,
+ "panel_genes_unresolved": [
+  "ENSG00000256618",
+  "ENSG00000269028",
+  "ENSG00000177354"
+ ],
+ "recipe": "log1p, per-sample z across ALL genes of the GSE130970 counts matrix (ddof 1), panel slice, 2 dp",
+ "source_matrix": "GSE130970_counts_entrez.csv.gz (private data root; aggregate values only are published)",
+ "universe_genes": 19585,
+ "exemplar_value_stats": {
+  "F0": {
+   "sample": "440438.1.X_4",
+   "n_genes": 197,
+   "mean": -0.3687,
+   "sd": 0.8673,
+   "min": -1.93,
+   "max": 2.17
+  },
+  "F1": {
+   "sample": "440484.1.X_4",
+   "n_genes": 197,
+   "mean": -0.3634,
+   "sd": 0.8111,
+   "min": -1.91,
+   "max": 2.02
+  },
+  "F2": {
+   "sample": "440383.1.X_1",
+   "n_genes": 197,
+   "mean": -0.2736,
+   "sd": 0.7845,
+   "min": -2.01,
+   "max": 2.06
+  },
+  "F3": {
+   "sample": "440377.1.X_1",
+   "n_genes": 197,
+   "mean": -0.2494,
+   "sd": 0.7469,
+   "min": -1.94,
+   "max": 2.01
+  },
+  "F4": {
+   "sample": "440411.1.X_7",
+   "n_genes": 197,
+   "mean": -0.3701,
+   "sd": 0.8369,
+   "min": -1.98,
+   "max": 2.09
+  }
+ },
+ "frozen_target_stats_reference": {
+  "mean": 0.7613,
+  "sd": 1.0025,
+  "min": -0.6,
+  "note": "MB-2001 item GSM<redacted>, for scale comparison"
+ },
+ "original_5shot_panel_overlap": {
+  "shared_genes": 4,
+  "shared": [
+   "CFHR1",
+   "CFHR3",
+   "CRP",
+   "HMGCS1"
+  ]
+ },
+ "overlap_check": {
+  "max_abs_pearson_r_vs_test": 0.5214,
+  "genes_checked": 18660,
+  "accession_overlap": 0
+ },
+ "prompt_template": "original 5-shot prompts with only each example's gene-value block replaced; target block byte-identical",
+ "n_prompt_records": 650
+}

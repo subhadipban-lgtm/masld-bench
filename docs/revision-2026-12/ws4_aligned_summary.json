@@ -1,0 +1,358 @@
+{
+ "question": "does the 5-shot harm survive when the exemplar representation is aligned to the evaluation representation?",
+ "model": "deepseek-v4-flash",
+ "reasoning": "disabled",
+ "protocol": "Q1 tier (JSON schema, 2,048 tokens, temperature 0)",
+ "representation_of_aligned_arm": {
+  "panel_genes_shared_with_evaluation": 197,
+  "panel_genes_total": 200,
+  "unresolved_panel_genes": [
+   "ENSG00000256618",
+   "ENSG00000269028",
+   "ENSG00000177354"
+  ],
+  "recipe": "log1p, per-sample z across ALL genes of the GSE130970 counts matrix (ddof 1), panel slice, 2 dp",
+  "residual_cohort_difference": "the exemplar source matrix annotates 19,585 mostly-detected protein-coding Entrez genes (10% zeros, per-sample mean log1p 4.79) while the evaluation source matrix carries 64,253 Ensembl features (64% zeros, mean log1p 1.40), so the exemplar panel mean is -0.37 against the evaluation panel mean +0.76 even under the identical recipe; this cross-cohort scale difference is inherent to using a non-overlapping cohort and is disclosed rather than corrected",
+  "exemplar_value_stats": {
+   "F0": {
+    "sample": "440438.1.X_4",
+    "n_genes": 197,
+    "mean": -0.3687,
+    "sd": 0.8673,
+    "min": -1.93,
+    "max": 2.17
+   },
+   "F1": {
+    "sample": "440484.1.X_4",
+    "n_genes": 197,
+    "mean": -0.3634,
+    "sd": 0.8111,
+    "min": -1.91,
+    "max": 2.02
+   },
+   "F2": {
+    "sample": "440383.1.X_1",
+    "n_genes": 197,
+    "mean": -0.2736,
+    "sd": 0.7845,
+    "min": -2.01,
+    "max": 2.06
+   },
+   "F3": {
+    "sample": "440377.1.X_1",
+    "n_genes": 197,
+    "mean": -0.2494,
+    "sd": 0.7469,
+    "min": -1.94,
+    "max": 2.01
+   },
+   "F4": {
+    "sample": "440411.1.X_7",
+    "n_genes": 197,
+    "mean": -0.3701,
+    "sd": 0.8369,
+    "min": -1.98,
+    "max": 2.09
+   }
+  }
+ },
+ "results": [
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2001",
+   "condition": "ensembl_5shot_aligned:aligned",
+   "n": 163,
+   "coverage": 1.0,
+   "accuracy": 0.3558,
+   "yes_answers": 135
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2001",
+   "condition": "ensembl_5shot_aligned:original_5shot",
+   "n": 163,
+   "coverage": 1.0,
+   "accuracy": 0.3804,
+   "yes_answers": 127
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2001",
+   "condition": "ensembl_5shot_aligned:0shot",
+   "n": 163,
+   "coverage": 1.0,
+   "accuracy": 0.6626,
+   "yes_answers": 3
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2001",
+   "condition": "hgnc_5shot_aligned:aligned",
+   "n": 163,
+   "coverage": 1.0,
+   "accuracy": 0.362,
+   "yes_answers": 158
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2001",
+   "condition": "hgnc_5shot_aligned:original_5shot",
+   "n": 163,
+   "coverage": 1.0,
+   "accuracy": 0.5092,
+   "yes_answers": 118
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2001",
+   "condition": "hgnc_5shot_aligned:0shot",
+   "n": 163,
+   "coverage": 1.0,
+   "accuracy": 0.6626,
+   "yes_answers": 3
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2005",
+   "condition": "ensembl_5shot_aligned:aligned",
+   "n": 162,
+   "coverage": 1.0,
+   "mae_in_domain": 1.9136,
+   "in_domain": 162,
+   "pred_mean": 0.704
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2005",
+   "condition": "ensembl_5shot_aligned:original_5shot",
+   "n": 162,
+   "coverage": 1.0,
+   "mae_in_domain": 1.7469,
+   "in_domain": 162,
+   "pred_mean": 3.093
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2005",
+   "condition": "ensembl_5shot_aligned:0shot",
+   "n": 162,
+   "coverage": 1.0,
+   "mae_in_domain": 1.1914,
+   "in_domain": 162,
+   "pred_mean": 1.167
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2005",
+   "condition": "hgnc_5shot_aligned:aligned",
+   "n": 162,
+   "coverage": 1.0,
+   "mae_in_domain": 1.6543,
+   "in_domain": 162,
+   "pred_mean": 0.84
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2005",
+   "condition": "hgnc_5shot_aligned:original_5shot",
+   "n": 162,
+   "coverage": 1.0,
+   "mae_in_domain": 2.1975,
+   "in_domain": 162,
+   "pred_mean": 3.951
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2005",
+   "condition": "hgnc_5shot_aligned:0shot",
+   "n": 162,
+   "coverage": 1.0,
+   "mae_in_domain": 1.1914,
+   "in_domain": 162,
+   "pred_mean": 1.167
+  }
+ ],
+ "contrasts": [
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2001",
+   "condition": "ensembl_5shot_aligned",
+   "contrast": "aligned_5shot vs 0shot",
+   "metric": "accuracy_gain",
+   "n_pairs": 163,
+   "estimate": -0.3067,
+   "ci_lo": -0.4417,
+   "ci_hi": -0.1779,
+   "mcnemar_p": 1.605711265765883e-05,
+   "mcnemar_b": 41,
+   "mcnemar_c": 91,
+   "bootstrap_p": 0.0
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2001",
+   "condition": "ensembl_5shot_aligned",
+   "contrast": "aligned_5shot vs original_5shot",
+   "metric": "accuracy_gain",
+   "n_pairs": 163,
+   "estimate": -0.0245,
+   "ci_lo": -0.0982,
+   "ci_hi": 0.0491,
+   "mcnemar_p": 0.6271025701571489,
+   "mcnemar_b": 17,
+   "mcnemar_c": 21,
+   "bootstrap_p": 0.56
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2001",
+   "condition": "ensembl_5shot_aligned",
+   "contrast": "original_5shot vs 0shot",
+   "metric": "accuracy_gain",
+   "n_pairs": 163,
+   "estimate": -0.2822,
+   "ci_lo": -0.4172,
+   "ci_hi": -0.1532,
+   "mcnemar_p": 4.410029455394904e-05,
+   "mcnemar_b": 39,
+   "mcnemar_c": 85,
+   "bootstrap_p": 0.0
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2001",
+   "condition": "hgnc_5shot_aligned",
+   "contrast": "aligned_5shot vs 0shot",
+   "metric": "accuracy_gain",
+   "n_pairs": 163,
+   "estimate": -0.3006,
+   "ci_lo": -0.4417,
+   "ci_hi": -0.1534,
+   "mcnemar_p": 0.00010223053850817282,
+   "mcnemar_b": 53,
+   "mcnemar_c": 102,
+   "bootstrap_p": 0.001
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2001",
+   "condition": "hgnc_5shot_aligned",
+   "contrast": "aligned_5shot vs original_5shot",
+   "metric": "accuracy_gain",
+   "n_pairs": 163,
+   "estimate": -0.1472,
+   "ci_lo": -0.2209,
+   "ci_hi": -0.0736,
+   "mcnemar_p": 0.0001821658297558315,
+   "mcnemar_b": 8,
+   "mcnemar_c": 32,
+   "bootstrap_p": 0.0
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2001",
+   "condition": "hgnc_5shot_aligned",
+   "contrast": "original_5shot vs 0shot",
+   "metric": "accuracy_gain",
+   "n_pairs": 163,
+   "estimate": -0.1534,
+   "ci_lo": -0.2822,
+   "ci_hi": -0.0307,
+   "mcnemar_p": 0.024793536339643648,
+   "mcnemar_b": 45,
+   "mcnemar_c": 70,
+   "bootstrap_p": 0.021
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2005",
+   "condition": "ensembl_5shot_aligned",
+   "contrast": "aligned_5shot vs 0shot",
+   "metric": "in_domain_mae_reduction",
+   "n_pairs": 162,
+   "estimate": -0.7222,
+   "ci_lo": -0.9012,
+   "ci_hi": -0.5432,
+   "exact_sign_p": 2.804839880883607e-13,
+   "bootstrap_p": 0.0,
+   "n_better": 105,
+   "n_worse": 24
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2005",
+   "condition": "ensembl_5shot_aligned",
+   "contrast": "aligned_5shot vs original_5shot",
+   "metric": "in_domain_mae_reduction",
+   "n_pairs": 162,
+   "estimate": -0.1667,
+   "ci_lo": -0.4631,
+   "ci_hi": 0.142,
+   "exact_sign_p": 0.09504367479940816,
+   "bootstrap_p": 0.286,
+   "n_better": 61,
+   "n_worse": 43
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2005",
+   "condition": "ensembl_5shot_aligned",
+   "contrast": "original_5shot vs 0shot",
+   "metric": "in_domain_mae_reduction",
+   "n_pairs": 162,
+   "estimate": -0.5556,
+   "ci_lo": -0.8148,
+   "ci_hi": -0.2963,
+   "exact_sign_p": 0.0015581706108055645,
+   "bootstrap_p": 0.0,
+   "n_better": 84,
+   "n_worse": 47
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2005",
+   "condition": "hgnc_5shot_aligned",
+   "contrast": "aligned_5shot vs 0shot",
+   "metric": "in_domain_mae_reduction",
+   "n_pairs": 162,
+   "estimate": -0.463,
+   "ci_lo": -0.6605,
+   "ci_hi": -0.2654,
+   "exact_sign_p": 1.0871035241382737e-07,
+   "bootstrap_p": 0.0,
+   "n_better": 94,
+   "n_worse": 34
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2005",
+   "condition": "hgnc_5shot_aligned",
+   "contrast": "aligned_5shot vs original_5shot",
+   "metric": "in_domain_mae_reduction",
+   "n_pairs": 162,
+   "estimate": 0.5432,
+   "ci_lo": 0.2222,
+   "ci_hi": 0.8642,
+   "exact_sign_p": 0.03751423180190034,
+   "bootstrap_p": 0.001,
+   "n_better": 36,
+   "n_worse": 57
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "task": "MB-2005",
+   "condition": "hgnc_5shot_aligned",
+   "contrast": "original_5shot vs 0shot",
+   "metric": "in_domain_mae_reduction",
+   "n_pairs": 162,
+   "estimate": -1.0062,
+   "ci_lo": -1.3025,
+   "ci_hi": -0.7037,
+   "exact_sign_p": 6.493107355315602e-08,
+   "bootstrap_p": 0.0,
+   "n_better": 105,
+   "n_worse": 40
+  }
+ ],
+ "spend_usd": 0.4171
+}

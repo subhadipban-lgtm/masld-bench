@@ -1,0 +1,13 @@
+model	task	condition	contrast	metric	n_pairs	estimate	ci_lo	ci_hi	mcnemar_p	mcnemar_b	mcnemar_c	bootstrap_p
+deepseek-v4-flash	MB-2001	ensembl_5shot_aligned	aligned_5shot vs 0shot	accuracy_gain	163	-0.3067	-0.4417	-0.1779	1.605711265765883e-05	41	91	0.0
+deepseek-v4-flash	MB-2001	ensembl_5shot_aligned	aligned_5shot vs original_5shot	accuracy_gain	163	-0.0245	-0.0982	0.0491	0.6271025701571489	17	21	0.56
+deepseek-v4-flash	MB-2001	ensembl_5shot_aligned	original_5shot vs 0shot	accuracy_gain	163	-0.2822	-0.4172	-0.1532	4.410029455394904e-05	39	85	0.0
+deepseek-v4-flash	MB-2001	hgnc_5shot_aligned	aligned_5shot vs 0shot	accuracy_gain	163	-0.3006	-0.4417	-0.1534	0.00010223053850817282	53	102	0.001
+deepseek-v4-flash	MB-2001	hgnc_5shot_aligned	aligned_5shot vs original_5shot	accuracy_gain	163	-0.1472	-0.2209	-0.0736	0.0001821658297558315	8	32	0.0
+deepseek-v4-flash	MB-2001	hgnc_5shot_aligned	original_5shot vs 0shot	accuracy_gain	163	-0.1534	-0.2822	-0.0307	0.024793536339643648	45	70	0.021
+deepseek-v4-flash	MB-2005	ensembl_5shot_aligned	aligned_5shot vs 0shot	in_domain_mae_reduction	162	-0.7222	-0.9012	-0.5432				0.0
+deepseek-v4-flash	MB-2005	ensembl_5shot_aligned	aligned_5shot vs original_5shot	in_domain_mae_reduction	162	-0.1667	-0.4631	0.142				0.286
+deepseek-v4-flash	MB-2005	ensembl_5shot_aligned	original_5shot vs 0shot	in_domain_mae_reduction	162	-0.5556	-0.8148	-0.2963				0.0
+deepseek-v4-flash	MB-2005	hgnc_5shot_aligned	aligned_5shot vs 0shot	in_domain_mae_reduction	162	-0.463	-0.6605	-0.2654				0.0
+deepseek-v4-flash	MB-2005	hgnc_5shot_aligned	aligned_5shot vs original_5shot	in_domain_mae_reduction	162	0.5432	0.2222	0.8642				0.001
+deepseek-v4-flash	MB-2005	hgnc_5shot_aligned	original_5shot vs 0shot	in_domain_mae_reduction	162	-1.0062	-1.3025	-0.7037				0.0

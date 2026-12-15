@@ -1,0 +1,13 @@
+model	task	condition	n	coverage	accuracy	yes_answers
+deepseek-v4-flash	MB-2001	ensembl_5shot_aligned:aligned	163	1.0	0.3558	135
+deepseek-v4-flash	MB-2001	ensembl_5shot_aligned:original_5shot	163	1.0	0.3804	127
+deepseek-v4-flash	MB-2001	ensembl_5shot_aligned:0shot	163	1.0	0.6626	3
+deepseek-v4-flash	MB-2001	hgnc_5shot_aligned:aligned	163	1.0	0.362	158
+deepseek-v4-flash	MB-2001	hgnc_5shot_aligned:original_5shot	163	1.0	0.5092	118
+deepseek-v4-flash	MB-2001	hgnc_5shot_aligned:0shot	163	1.0	0.6626	3
+deepseek-v4-flash	MB-2005	ensembl_5shot_aligned:aligned	162	1.0		
+deepseek-v4-flash	MB-2005	ensembl_5shot_aligned:original_5shot	162	1.0		
+deepseek-v4-flash	MB-2005	ensembl_5shot_aligned:0shot	162	1.0		
+deepseek-v4-flash	MB-2005	hgnc_5shot_aligned:aligned	162	1.0		
+deepseek-v4-flash	MB-2005	hgnc_5shot_aligned:original_5shot	162	1.0		
+deepseek-v4-flash	MB-2005	hgnc_5shot_aligned:0shot	162	1.0		
