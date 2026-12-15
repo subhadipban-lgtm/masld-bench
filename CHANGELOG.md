@@ -1,3 +1,16 @@
+## Unreleased — peer-review revision analyses (2026-12-15)
+
+- Added `docs/revision-2026-12/` with the revision tables, the naming-by-prompting figure and the
+  consistency report. Aggregate numbers only: no per-sample predictions, prompt text or responses.
+- Canonical 300-pair MB-2003 set now covers 16 of the 17 eligible models after re-querying DeepSeek
+  Chat on the canonical pairs; Nemotron 120B cannot be re-queried (route no longer served).
+- Corrected the regression baseline comparison to a genuinely paired test using the training-fold
+  baseline's per-item predictions. The frontier result becomes weaker for the models: 0 of 8 cells
+  significantly better than baseline, 4 worse on the paired interval.
+- Added the gene-naming by prompting ablation and the 2,048-token re-run of two current models with
+  reasoning disabled.
+- `RELEASE_MANIFEST.json` and release `2026.11.10-eligible.1` are unchanged; these tables are additive.
+
 # Changelog
 
 ## Unreleased — merged `masld-llm-bench` workspace (2026-11-23)

@@ -1,0 +1,789 @@
+{
+ "generated_utc": "2026-12-15T06:29:09+00:00",
+ "run_directory": "<masld-llm-workspace>",
+ "run_started_local": "2026-12-14T17:06:55",
+ "n_checks": 5,
+ "n_passed": 5,
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "no v6/v7 checkpoint in primary tissue tables, summaries, new archives or figures",
+   "passed": true,
+   "violations": [],
+   "exposed_rows_kept_as_diagnostics": {
+    "ws3_truncation_recovery.tsv": 12,
+    "ws1_parser_impact_by_model.tsv": 6,
+    "ws1_parser_failure_audit.tsv": 32,
+    "ws1_degenerate_digit_outputs_all_numeric_tasks.tsv": 5,
+    "ws1_mb2003_alignment_audit.tsv": 3
+   }
+  },
+  {
+   "check": "evaluated-set denominators recomputed from the frozen archives equal the canonical sizes",
+   "passed": true,
+   "recomputed": {
+    "MB-2001": 163,
+    "MB-2002": 163,
+    "MB-2005": 162,
+    "MB-2006": 163,
+    "MB-2003": 300,
+    "MB-8901": 112,
+    "MB-8911": 179
+   },
+   "canonical": {
+    "MB-2001": 163,
+    "MB-2002": 163,
+    "MB-2003": 300,
+    "MB-2005": 162,
+    "MB-2006": 163,
+    "MB-8901": 112,
+    "MB-8911": 179
+   },
+   "pairwise_prompt_hashes_match_frozen_corpus": true,
+   "cfRNA": {
+    "MB-8901": {
+     "corpus_items": 112,
+     "models_with_task": 12,
+     "items_in_every_model": 112,
+     "items_in_any_model": 112
+    },
+    "MB-8911": {
+     "corpus_items": 179,
+     "models_with_task": 12,
+     "items_in_every_model": 179,
+     "items_in_any_model": 179
+    }
+   },
+   "table_rows_with_wrong_n": [],
+   "ws4_aligned_items": {
+    "MB-2001": 163,
+    "MB-2005": 162
+   }
+  },
+  {
+   "check": "every new response record carries full provenance and hashes back to the frozen or prepared prompt",
+   "passed": true,
+   "archives_checked": 48,
+   "problems": [],
+   "plan_requests": 13356,
+   "plan_requests_matching_frozen_prompts": 13356,
+   "archives": {
+    "ws3_rerun_archives/api__amazon__nova-pro-v1__MB-2001__s2048.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "amazon/nova-pro-v1"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__anthropic__claude-sonnet-4.5__MB-2001__s2048.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "anthropic/claude-sonnet-4.5"
+     ],
+     "system_fingerprint_values": [
+      ""
+     ]
+    },
+    "ws3_rerun_archives/api__anthropic__claude-sonnet-4.5__MB-2002__s2048.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "anthropic/claude-sonnet-4.5"
+     ],
+     "system_fingerprint_values": [
+      ""
+     ]
+    },
+    "ws3_rerun_archives/api__anthropic__claude-sonnet-4.5__MB-8901__s2048.jsonl": {
+     "records": 112,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 112
+     },
+     "provider_model_id": [
+      "anthropic/claude-sonnet-4.5"
+     ],
+     "system_fingerprint_values": [
+      ""
+     ]
+    },
+    "ws3_rerun_archives/api__anthropic__claude-sonnet-4.5__MB-8911__s2048.jsonl": {
+     "records": 179,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 179
+     },
+     "provider_model_id": [
+      "anthropic/claude-sonnet-4.5"
+     ],
+     "system_fingerprint_values": [
+      ""
+     ]
+    },
+    "ws3_rerun_archives/api__anthropic__claude-sonnet-4.5__ws4_MB-2001__hgnc_0shot__s2048.jsonl": {
+     "records": 163,
+     "by_condition": {
+      "hgnc_0shot": 163
+     },
+     "provider_model_id": [
+      "anthropic/claude-sonnet-4.5"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__anthropic__claude-sonnet-4.5__ws4_MB-2001__hgnc_5shot__s2048.jsonl": {
+     "records": 163,
+     "by_condition": {
+      "hgnc_5shot": 163
+     },
+     "provider_model_id": [
+      "anthropic/claude-sonnet-4.5"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__anthropic__claude-sonnet-4.5__ws4_MB-2005__ensembl_0shot__s2048.jsonl": {
+     "records": 162,
+     "by_condition": {
+      "ensembl_0shot": 162
+     },
+     "provider_model_id": [
+      "anthropic/claude-sonnet-4.5"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__anthropic__claude-sonnet-4.5__ws4_MB-2005__hgnc_0shot__s2048.jsonl": {
+     "records": 162,
+     "by_condition": {
+      "hgnc_0shot": 162
+     },
+     "provider_model_id": [
+      "anthropic/claude-sonnet-4.5"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__deepseek-v4-flash__MB-2001__s2048_noreason.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "deepseek/deepseek-v4-flash"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported",
+      "vllm-0.34.0rc1.dev206+gf5d93296c-dp2-ep-c263246f"
+     ]
+    },
+    "ws3_rerun_archives/api__deepseek-v4-flash__MB-2002__s2048_noreason.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "deepseek/deepseek-v4-flash"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported",
+      "vllm-0.34.0rc1.dev206+gf5d93296c-dp2-ep-c263246f"
+     ]
+    },
+    "ws3_rerun_archives/api__deepseek-v4-flash__MB-2005__s2048_noreason.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "deepseek/deepseek-v4-flash"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported",
+      "vllm-0.34.0rc1.dev206+gf5d93296c-dp2-ep-c263246f"
+     ]
+    },
+    "ws3_rerun_archives/api__deepseek-v4-flash__MB-2006__s2048_noreason.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "deepseek/deepseek-v4-flash"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported",
+      "vllm-0.34.0rc1.dev206+gf5d93296c-dp2-ep-c263246f"
+     ]
+    },
+    "ws3_rerun_archives/api__deepseek-v4-flash__ws4_MB-2001__ensembl_5shot__s2048_noreason.jsonl": {
+     "records": 163,
+     "by_condition": {
+      "ensembl_5shot": 163
+     },
+     "provider_model_id": [
+      "deepseek/deepseek-v4-flash"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported",
+      "vllm-0.34.0rc1.dev206+gf5d93296c-dp2-ep-c263246f"
+     ]
+    },
+    "ws3_rerun_archives/api__deepseek-v4-flash__ws4_MB-2001__hgnc_0shot__s2048_noreason.jsonl": {
+     "records": 163,
+     "by_condition": {
+      "hgnc_0shot": 163
+     },
+     "provider_model_id": [
+      "deepseek/deepseek-v4-flash"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported",
+      "vllm-0.34.0rc1.dev206+gf5d93296c-dp2-ep-c263246f"
+     ]
+    },
+    "ws3_rerun_archives/api__deepseek-v4-flash__ws4_MB-2001__hgnc_5shot__s2048_noreason.jsonl": {
+     "records": 163,
+     "by_condition": {
+      "hgnc_5shot": 163
+     },
+     "provider_model_id": [
+      "deepseek/deepseek-v4-flash"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported",
+      "vllm-0.34.0rc1.dev206+gf5d93296c-dp2-ep-c263246f"
+     ]
+    },
+    "ws3_rerun_archives/api__deepseek-v4-flash__ws4_MB-2005__ensembl_5shot__s2048_noreason.jsonl": {
+     "records": 162,
+     "by_condition": {
+      "ensembl_5shot": 162
+     },
+     "provider_model_id": [
+      "deepseek/deepseek-v4-flash"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported",
+      "vllm-0.34.0rc1.dev206+gf5d93296c-dp2-ep-c263246f"
+     ]
+    },
+    "ws3_rerun_archives/api__deepseek-v4-flash__ws4_MB-2005__hgnc_0shot__s2048_noreason.jsonl": {
+     "records": 162,
+     "by_condition": {
+      "hgnc_0shot": 162
+     },
+     "provider_model_id": [
+      "deepseek/deepseek-v4-flash"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported",
+      "vllm-0.34.0rc1.dev206+gf5d93296c-dp2-ep-c263246f"
+     ]
+    },
+    "ws3_rerun_archives/api__deepseek-v4-flash__ws4_MB-2005__hgnc_5shot__s2048_noreason.jsonl": {
+     "records": 162,
+     "by_condition": {
+      "hgnc_5shot": 162
+     },
+     "provider_model_id": [
+      "deepseek/deepseek-v4-flash"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported",
+      "vllm-0.34.0rc1.dev206+gf5d93296c-dp2-ep-c263246f"
+     ]
+    },
+    "ws3_rerun_archives/api__deepseek__deepseek-chat__MB-2003__s2048.jsonl": {
+     "records": 290,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 290
+     },
+     "provider_model_id": [
+      "deepseek/deepseek-chat"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__glm-5.2__MB-2001__s2048.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "z-ai/glm-5.2"
+     ],
+     "system_fingerprint_values": [
+      "default",
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__glm-5.2__MB-2001__s2048_noreason.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "z-ai/glm-5.2"
+     ],
+     "system_fingerprint_values": [
+      "default",
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__glm-5.2__MB-2002__s2048_noreason.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "z-ai/glm-5.2"
+     ],
+     "system_fingerprint_values": [
+      "default",
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__glm-5.2__MB-2005__s2048_noreason.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "z-ai/glm-5.2"
+     ],
+     "system_fingerprint_values": [
+      "default",
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__glm-5.2__MB-2006__s2048_noreason.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "z-ai/glm-5.2"
+     ],
+     "system_fingerprint_values": [
+      "default",
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__glm-5.2__ws4_MB-2001__hgnc_0shot__s2048_noreason.jsonl": {
+     "records": 163,
+     "by_condition": {
+      "hgnc_0shot": 163
+     },
+     "provider_model_id": [
+      "z-ai/glm-5.2"
+     ],
+     "system_fingerprint_values": [
+      "default",
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__openai__gpt-4.1__ws4_MB-2001__ensembl_0shot__s2048.jsonl": {
+     "records": 163,
+     "by_condition": {
+      "ensembl_0shot": 163
+     },
+     "provider_model_id": [
+      "openai/gpt-4.1"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__openai__gpt-4.1__ws4_MB-2001__ensembl_5shot__s2048.jsonl": {
+     "records": 163,
+     "by_condition": {
+      "ensembl_5shot": 163
+     },
+     "provider_model_id": [
+      "openai/gpt-4.1"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__openai__gpt-4.1__ws4_MB-2001__hgnc_0shot__s2048.jsonl": {
+     "records": 163,
+     "by_condition": {
+      "hgnc_0shot": 163
+     },
+     "provider_model_id": [
+      "openai/gpt-4.1"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__openai__gpt-4.1__ws4_MB-2001__hgnc_5shot__s2048.jsonl": {
+     "records": 163,
+     "by_condition": {
+      "hgnc_5shot": 163
+     },
+     "provider_model_id": [
+      "openai/gpt-4.1"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__openai__gpt-4.1__ws4_MB-2005__ensembl_0shot__s2048.jsonl": {
+     "records": 162,
+     "by_condition": {
+      "ensembl_0shot": 162
+     },
+     "provider_model_id": [
+      "openai/gpt-4.1"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__openai__gpt-4.1__ws4_MB-2005__ensembl_5shot__s2048.jsonl": {
+     "records": 162,
+     "by_condition": {
+      "ensembl_5shot": 162
+     },
+     "provider_model_id": [
+      "openai/gpt-4.1"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__openai__gpt-4.1__ws4_MB-2005__hgnc_0shot__s2048.jsonl": {
+     "records": 162,
+     "by_condition": {
+      "hgnc_0shot": 162
+     },
+     "provider_model_id": [
+      "openai/gpt-4.1"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__openai__gpt-4.1__ws4_MB-2005__hgnc_5shot__s2048.jsonl": {
+     "records": 162,
+     "by_condition": {
+      "hgnc_5shot": 162
+     },
+     "provider_model_id": [
+      "openai/gpt-4.1"
+     ],
+     "system_fingerprint_values": [
+      "openrouter:unreported"
+     ]
+    },
+    "ws3_rerun_archives/api__openai__gpt-5.6-luna__MB-2001__s2048.jsonl": {
+     "records": 168,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 168
+     },
+     "provider_model_id": [
+      "openai/gpt-5.6-luna"
+     ],
+     "system_fingerprint_values": [
+      ""
+     ]
+    },
+    "ws3_rerun_archives/qwen3-0.6b-masld-v5__tissue__b128.jsonl": {
+     "records": 672,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 672
+     },
+     "provider_model_id": [
+      "Qwen/Qwen3-0.6B+lora:b2ee8d9bc94ede00"
+     ],
+     "system_fingerprint_values": [
+      "local|NVIDIA A100-SXM4-80GB|python=3.13.18|torch=2.14.1+cu130|cuda=13.0|transformers=5.27.1|dtype=bfloat16|base=Qwen/Qwen3-0.6B|lora_sha16=b2ee8d9bc94ede00|decode=greedy|left_pad_batch<=8|batch_tokens<=32768|max_prompt_tokens=4096"
+     ],
+     "complete_over_all_168_items_x_4_tasks": true
+    },
+    "ws3_rerun_archives/qwen3-0.6b-masld__tissue__b128.jsonl": {
+     "records": 672,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 672
+     },
+     "provider_model_id": [
+      "Qwen/Qwen3-0.6B+lora:2d5c96161e118779"
+     ],
+     "system_fingerprint_values": [
+      "local|NVIDIA A100-SXM4-80GB|python=3.13.18|torch=2.14.1+cu130|cuda=13.0|transformers=5.27.1|dtype=bfloat16|base=Qwen/Qwen3-0.6B|lora_sha16=2d5c96161e118779|decode=greedy|left_pad_batch<=8|batch_tokens<=32768|max_prompt_tokens=4096"
+     ],
+     "complete_over_all_168_items_x_4_tasks": true
+    },
+    "ws3_rerun_archives/qwen3-1.7b-masld-v5__tissue__b128.jsonl": {
+     "records": 672,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 672
+     },
+     "provider_model_id": [
+      "Qwen/Qwen3-1.7B+lora:cb0b274eaa2edfc2"
+     ],
+     "system_fingerprint_values": [
+      "local|NVIDIA A100-SXM4-80GB|python=3.13.18|torch=2.14.1+cu130|cuda=13.0|transformers=5.27.1|dtype=bfloat16|base=Qwen/Qwen3-1.7B|lora_sha16=cb0b274eaa2edfc2|decode=greedy|left_pad_batch<=8|batch_tokens<=32768|max_prompt_tokens=4096"
+     ],
+     "complete_over_all_168_items_x_4_tasks": true
+    },
+    "ws3_rerun_archives/qwen3-1.7b-masld-v5__ws4_ablation.jsonl": {
+     "records": 1300,
+     "by_condition": {
+      "ensembl_0shot": 325,
+      "ensembl_5shot": 325,
+      "hgnc_0shot": 325,
+      "hgnc_5shot": 325
+     },
+     "provider_model_id": [
+      "Qwen/Qwen3-1.7B+lora:cb0b274eaa2edfc2"
+     ],
+     "system_fingerprint_values": [
+      "local|NVIDIA A100-SXM4-80GB|python=3.13.18|torch=2.14.1+cu130|cuda=13.0|transformers=5.27.1|dtype=bfloat16|base=Qwen/Qwen3-1.7B|lora_sha16=cb0b274eaa2edfc2|decode=greedy|left_pad_batch<=8|batch_tokens<=65536|max_prompt_tokens=32768"
+     ]
+    },
+    "ws3_rerun_archives/qwen3-1.7b-masld__tissue__b128.jsonl": {
+     "records": 672,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 672
+     },
+     "provider_model_id": [
+      "Qwen/Qwen3-1.7B+lora:5b0df63abf4655e1"
+     ],
+     "system_fingerprint_values": [
+      "local|NVIDIA A100-SXM4-80GB|python=3.13.18|torch=2.14.1+cu130|cuda=13.0|transformers=5.27.1|dtype=bfloat16|base=Qwen/Qwen3-1.7B|lora_sha16=5b0df63abf4655e1|decode=greedy|left_pad_batch<=8|batch_tokens<=32768|max_prompt_tokens=4096"
+     ],
+     "complete_over_all_168_items_x_4_tasks": true
+    },
+    "ws3_rerun_archives/validation/qwen3-0.6b-masld-v5__tissue__orig24_validate.jsonl": {
+     "records": 32,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 32
+     },
+     "provider_model_id": [
+      "Qwen/Qwen3-0.6B+lora:b2ee8d9bc94ede00"
+     ],
+     "system_fingerprint_values": [
+      "local|NVIDIA A100-SXM4-80GB|python=3.13.18|torch=2.14.1+cu130|cuda=13.0|transformers=5.27.1|dtype=bfloat16|base=Qwen/Qwen3-0.6B|lora_sha16=b2ee8d9bc94ede00|decode=greedy|left_pad_batch<=8|batch_tokens<=32768|max_prompt_tokens=4096"
+     ]
+    },
+    "ws3_rerun_archives/validation/qwen3-0.6b-masld__tissue__orig30_validate.jsonl": {
+     "records": 32,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 32
+     },
+     "provider_model_id": [
+      "Qwen/Qwen3-0.6B+lora:2d5c96161e118779"
+     ],
+     "system_fingerprint_values": [
+      "local|NVIDIA A100-SXM4-80GB|python=3.13.18|torch=2.14.1+cu130|cuda=13.0|transformers=5.27.1|dtype=bfloat16|base=Qwen/Qwen3-0.6B|lora_sha16=2d5c96161e118779|decode=greedy|left_pad_batch<=8|batch_tokens<=32768|max_prompt_tokens=4096"
+     ]
+    },
+    "ws3_rerun_archives/validation/qwen3-1.7b-masld-v5__tissue__orig24_validate.jsonl": {
+     "records": 32,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 32
+     },
+     "provider_model_id": [
+      "Qwen/Qwen3-1.7B+lora:cb0b274eaa2edfc2"
+     ],
+     "system_fingerprint_values": [
+      "local|NVIDIA A100-SXM4-80GB|python=3.13.18|torch=2.14.1+cu130|cuda=13.0|transformers=5.27.1|dtype=bfloat16|base=Qwen/Qwen3-1.7B|lora_sha16=cb0b274eaa2edfc2|decode=greedy|left_pad_batch<=8|batch_tokens<=32768|max_prompt_tokens=4096"
+     ]
+    },
+    "ws3_rerun_archives/validation/qwen3-1.7b-masld__tissue__orig30_validate.jsonl": {
+     "records": 32,
+     "by_condition": {
+      "frozen_zero_shot_ensembl": 32
+     },
+     "provider_model_id": [
+      "Qwen/Qwen3-1.7B+lora:5b0df63abf4655e1"
+     ],
+     "system_fingerprint_values": [
+      "local|NVIDIA A100-SXM4-80GB|python=3.13.18|torch=2.14.1+cu130|cuda=13.0|transformers=5.27.1|dtype=bfloat16|base=Qwen/Qwen3-1.7B|lora_sha16=5b0df63abf4655e1|decode=greedy|left_pad_batch<=8|batch_tokens<=32768|max_prompt_tokens=4096"
+     ]
+    }
+   }
+  },
+  {
+   "check": "figures render at 300 dpi (PDF and PNG) with no overlapping or clipped labels",
+   "passed": true,
+   "figures": {
+    "ws2_tissue_llm_vs_classical": {
+     "rendered": true,
+     "png_dpi": [
+      300.0,
+      300.0
+     ],
+     "png_pixels": [
+      4950,
+      2580
+     ],
+     "expected_pixels_at_300dpi": [
+      4950,
+      2580
+     ],
+     "pdf_bytes": 54514,
+     "pdf_header_ok": true,
+     "n_text_boxes": 72,
+     "text_text_overlaps": [],
+     "texts_outside_canvas": []
+    },
+    "ws4_ablation_comparison": {
+     "rendered": true,
+     "png_dpi": [
+      300.0,
+      300.0
+     ],
+     "png_pixels": [
+      5280,
+      2220
+     ],
+     "expected_pixels_at_300dpi": [
+      5280,
+      2220
+     ],
+     "pdf_bytes": 44463,
+     "pdf_header_ok": true,
+     "n_text_boxes": 71,
+     "text_text_overlaps": [],
+     "texts_outside_canvas": []
+    }
+   }
+  },
+  {
+   "check": "guardrails: frozen inputs unchanged, nothing written outside the run directory, one seed, API gate closed, exemplars disjoint",
+   "passed": true,
+   "corpus_index.json": {
+    "files": 26,
+    "changed_since_inventory": []
+   },
+   "archive_index.json": {
+    "files": 67,
+    "changed_since_inventory": []
+   },
+   "production_parser_unchanged": true,
+   "release_checkout": {
+    "head": "7e9e3bb",
+    "clean": true
+   },
+   "files_written_outside_run_dir_since_start": [],
+   "files_written_by_other_processes": [
+    "masld-llm/logs/autopilot_stderr.log"
+   ],
+   "seed_call_sites": [
+    [
+     "ws2_addendum.py",
+     "C.SEED"
+    ],
+    [
+     "ws2_classical_baselines.py",
+     "20260929"
+    ],
+    [
+     "ws2_classical_baselines.py",
+     "C.SEED"
+    ],
+    [
+     "ws2_positive_control_supervised.py",
+     "C.SEED"
+    ],
+    [
+     "ws2c_reference_predictions.py",
+     "C.SEED"
+    ],
+    [
+     "ws5_scope.py",
+     "C.SEED"
+    ],
+    [
+     "ws_common.py",
+     "SEED"
+    ],
+    [
+     "ws_common.py",
+     "seed"
+    ]
+   ],
+   "seed_and_bootstrap": {
+    "SEED": 20260929,
+    "N_BOOT": 2000
+   },
+   "api_gate": {
+    "estimate_status": "PENDING_USER_APPROVAL",
+    "api_calls_made_in_estimate": 0,
+    "approval_record": "api_spend_approval.json",
+    "approved": true,
+    "api_archives_present": [
+     "api__anthropic__claude-sonnet-4.5__MB-2001__s2048.jsonl",
+     "api__anthropic__claude-sonnet-4.5__ws4_MB-2001__hgnc_5shot__s2048.jsonl",
+     "api__deepseek-v4-flash__ws4_MB-2005__ensembl_5shot__s2048_noreason.jsonl",
+     "api__glm-5.2__MB-2005__s2048_noreason.jsonl",
+     "api__deepseek-v4-flash__ws4_MB-2005__hgnc_5shot__s2048_noreason.jsonl",
+     "api__openai__gpt-4.1__ws4_MB-2001__hgnc_5shot__s2048.jsonl",
+     "api__deepseek-v4-flash__MB-2005__s2048_noreason.jsonl",
+     "api__openai__gpt-4.1__ws4_MB-2005__hgnc_5shot__s2048.jsonl",
+     "api__anthropic__claude-sonnet-4.5__ws4_MB-2001__ensembl_5shot__s2048.partial.jsonl",
+     "api__anthropic__claude-sonnet-4.5__ws4_MB-2005__ensembl_0shot__s2048.jsonl",
+     "api__anthropic__claude-sonnet-4.5__MB-8911__s2048.jsonl",
+     "api__glm-5.2__MB-2001__s2048.jsonl",
+     "api__deepseek-v4-flash__MB-2001__s2048_noreason.jsonl",
+     "api__meta-llama__llama-3.3-70b-instruct__MB-2001__s2048.partial.jsonl",
+     "api__glm-5.2__MB-2001__s2048_noreason.jsonl",
+     "api__deepseek__deepseek-chat__MB-2003__s2048.jsonl",
+     "api__openai__gpt-4.1__ws4_MB-2001__hgnc_0shot__s2048.jsonl",
+     "api__openai__gpt-4.1__ws4_MB-2005__hgnc_0shot__s2048.jsonl",
+     "api__anthropic__claude-sonnet-4.5__ws4_MB-2001__hgnc_0shot__s2048.jsonl",
+     "api__deepseek-v4-flash__ws4_MB-2005__hgnc_0shot__s2048_noreason.jsonl",
+     "api__anthropic__claude-sonnet-4.5__ws4_MB-2005__hgnc_0shot__s2048.jsonl",
+     "api__openai__gpt-4.1__ws4_MB-2005__ensembl_5shot__s2048.jsonl",
+     "api__deepseek-v4-flash__MB-2006__s2048_noreason.jsonl",
+     "api__openai__gpt-4.1__ws4_MB-2001__ensembl_0shot__s2048.jsonl",
+     "api__glm-5.2__MB-2006__s2048_noreason.jsonl",
+     "api__deepseek-v4-flash__ws4_MB-2001__hgnc_0shot__s2048_noreason.jsonl",
+     "api__amazon__nova-pro-v1__MB-2001__s2048.jsonl",
+     "api__deepseek-v4-flash__ws4_MB-2001__hgnc_5shot__s2048_noreason.jsonl",
+     "api__openai__gpt-4.1__ws4_MB-2001__ensembl_5shot__s2048.jsonl",
+     "api__deepseek-v4-flash__ws4_MB-2001__ensembl_5shot__s2048_noreason.jsonl",
+     "api__deepseek-v4-flash__MB-2001__s8192.partial.jsonl",
+     "api__anthropic__claude-sonnet-4.5__MB-2002__s2048.jsonl",
+     "api__glm-5.2__MB-2001__s8192.partial.jsonl",
+     "api__anthropic__claude-sonnet-4.5__MB-8901__s2048.jsonl",
+     "api__openai__gpt-5.6-luna__MB-2001__s2048.jsonl",
+     "api__glm-5.2__MB-2002__s2048_noreason.jsonl",
+     "api__openai__gpt-4.1__ws4_MB-2005__ensembl_0shot__s2048.jsonl",
+     "api__glm-5.2__ws4_MB-2001__hgnc_0shot__s2048_noreason.jsonl",
+     "api__deepseek-v4-flash__MB-2002__s2048_noreason.jsonl"
+    ]
+   },
+   "exemplars": {
+    "chosen": [
+     "440377.1.X_1",
+     "440383.1.X_1",
+     "440411.1.X_7",
+     "440438.1.X_4",
+     "440484.1.X_4"
+    ],
+    "max_abs_r_with_any_test_sample": 0.5214211140821895,
+    "prompts_containing_a_test_accession": 0,
+    "pool_samples_checked": 78
+   }
+  }
+ ]
+}

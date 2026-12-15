@@ -1,0 +1,35 @@
+{
+ "seed": 20260929,
+ "folds": 5,
+ "stratified": true,
+ "items": {
+  "MB-2001": 163,
+  "MB-2002": 163,
+  "MB-2005": 162,
+  "MB-2006": 163
+ },
+ "checks_against_ws2_reference_rows": {
+  "MB-2001": {
+   "reproduced_accuracy": 0.656441717791411,
+   "table_accuracy": 0.656441717791411,
+   "matches": true
+  },
+  "MB-2002": {
+   "reproduced_accuracy": 0.24539877300613497,
+   "table_accuracy": 0.24539877300613497,
+   "matches": true
+  },
+  "MB-2005": {
+   "reproduced_mae": 1.0123456790123457,
+   "table_mae": 1.0123456790123457,
+   "matches": true
+  },
+  "MB-2006": {
+   "reproduced_mae": 1.4141104294478528,
+   "table_mae": 1.4141104294478528,
+   "matches": true
+  }
+ },
+ "all_match": true,
+ "note": "the fold-median predictor answers a different value in different folds; only its per-item answers allow a paired comparison"
+}

@@ -1,0 +1,18 @@
+model	model_label	roster	canonical_pairs_covered	canonical_pairs_total	frozen_items	frozen_valid	frozen_correct	frozen_accuracy_on_canonical_items	q1_tier_backfill_items	q1_tier_backfill_valid	q1_tier_backfill_correct	q1_tier_backfill_accuracy	accuracy_on_canonical_300_invalid_is_error	provenance	complete_on_canonical	mixed_budget
+amazon__nova-pro-v1	Nova Pro	eligible	300	300	300	200	99	0.33	0	0	0		0.33	frozen archive only	1	0
+anthropic__claude-sonnet-4.5	Claude Sonnet 4.5	eligible	300	300	300	299	183	0.61	0	0	0		0.61	frozen archive only	1	0
+deepseek__deepseek-chat	DeepSeek Chat	eligible	300	300	10	9	4	0.4	290	290	165	0.569	0.5633	10 frozen (original budget) + 290 Q1-tier	1	1
+google__gemini-2.5-pro	Gemini 2.5 Pro	eligible	300	300	300	5	2	0.0067	0	0	0		0.0067	frozen archive only	1	0
+inception__mercury-2.5	Mercury-2.5	eligible	300	300	300	268	131	0.4367	0	0	0		0.4367	frozen archive only	1	0
+meta-llama__llama-3.3-70b-instruct	Llama 3.3 70B	eligible	300	300	300	84	46	0.1533	0	0	0		0.1533	frozen archive only	1	0
+nvidia__nemotron-3-super-120b-a12b:free	Nemotron 120B	eligible	10	300	10	10	5	0.5	0	0	0		0.0167	frozen archive only	0	0
+openai__gpt-4.1	GPT-4.1	eligible	300	300	300	152	83	0.2767	0	0	0		0.2767	frozen archive only	1	0
+openai__gpt-4.1-mini	GPT-4.1-mini	eligible	300	300	300	201	111	0.37	0	0	0		0.37	frozen archive only	1	0
+openai__gpt-4o-mini	GPT-4o-mini	eligible	300	300	300	103	56	0.1867	0	0	0		0.1867	frozen archive only	1	0
+openai__gpt-5.6-luna	GPT-5.6 Luna	eligible	300	300	300	294	171	0.57	0	0	0		0.57	frozen archive only	1	0
+qwen3-0.6b-masld	Qwen3-0.6B v3	eligible	300	300	300	300	178	0.5933	0	0	0		0.5933	frozen archive only	1	0
+qwen3-0.6b-masld-v5	Qwen3-0.6B v5	eligible	300	300	300	300	140	0.4667	0	0	0		0.4667	frozen archive only	1	0
+qwen3-1.7b-masld	Qwen3-1.7B v3	eligible	300	300	300	300	141	0.47	0	0	0		0.47	frozen archive only	1	0
+qwen3-1.7b-masld-v5	Qwen3-1.7B v5	eligible	300	300	300	300	153	0.51	0	0	0		0.51	frozen archive only	1	0
+qwen__qwen-2.5-72b-instruct	Qwen2.5 72B	eligible	300	300	300	146	76	0.2533	0	0	0		0.2533	frozen archive only	1	0
+qwen__qwen3-235b-a22b-2507	Qwen3 235B	eligible	300	300	300	27	12	0.04	0	0	0		0.04	frozen archive only	1	0

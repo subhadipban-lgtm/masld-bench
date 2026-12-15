@@ -50,6 +50,31 @@ Regression reports conditional and joint-valid MAE, coverage, in-domain counts
 and failure-aware sensitivity. The exposed checkpoints are diagnostics, not
 primary generalization evidence.
 
+## Revision analyses (December 2026)
+
+The peer-review revision adds five analyses on the frozen archives. Aggregate tables, the figure and the
+consistency report are in [`docs/revision-2026-12/`](docs/revision-2026-12/), with the full narrative in
+its `revision-analysis-summary.md`.
+
+- **Canonical pairwise set.** 16 of the 17 eligible models are scored on one canonical 300-pair MB-2003
+  set. Claude Sonnet 4.5 leads at 0.610, Qwen3-0.6B v3 at 0.593, GPT-5.6 Luna 0.570, DeepSeek Chat
+  0.563 (10 pairs at the original budget plus 290 re-queried; labelled a mixed budget). Nemotron 120B
+  holds 10 of 300 pairs; its route is no longer served, so it is not ranked.
+- **Paired baseline statistics corrected.** The regression baselines are training-fold medians, which
+  answer differently per fold. Comparing a model's item error with the baseline's average MAE is not a
+  paired test; the comparison now uses the baseline's per-item answers, verified against the release's
+  reference rows. After the correction **0 of 8** current-model cells are significantly better than
+  their baseline and 4 are worse on the paired interval (1 under both tests). An earlier narrative in
+  this repository that counted three wins was wrong.
+- **Naming and prompting ablation.** Ensembl versus HGNC names crossed with 0-shot versus 5-shot, at
+  2,048 tokens with schema-constrained answers. Three models complete the design on both tissue tasks.
+  Naming changes answers model by model; five-shot prompting with cross-cohort exemplars lowers
+  performance in every model and task tested.
+- **Fair-budget re-run.** Two current models re-run at 2,048 output tokens with reasoning disabled reach
+  full valid coverage where the archived cells were truncated, and the conclusion does not change.
+- **Classical baseline on the identical representation.** Gradient boosting on the same frozen 200-gene
+  two-decimal panel reaches 0.834 accuracy (MB-2001) and 0.759 in-domain MAE (MB-2005).
+
 ## What is not included
 
 - Frozen expression-bearing prompts, source matrices, subject-level per-item
