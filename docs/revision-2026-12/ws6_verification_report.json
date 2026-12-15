@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T10:51:54+00:00",
+ "generated_utc": "2026-12-15T11:10:45+00:00",
  "run_directory": "<workspace>",
  "run_started_local": "2026-12-14T17:06:55",
  "n_checks": 5,
@@ -732,9 +732,9 @@
    },
    "production_parser_unchanged": true,
    "release_checkout": {
-    "head": "9467fb5",
+    "head": "9534fc1",
     "clean": true,
-    "head_reason": "revision: confound quantified in README, CHANGELOG, methods card"
+    "head_reason": "revision: refreshed consistency report and summary"
    },
    "files_written_outside_run_dir_since_start": [],
    "files_written_by_other_processes": [
@@ -750,12 +750,32 @@
      "reason": "amendment list for the author"
     },
     {
+     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/SUPPLEMENTARY_MATERIAL_revised_2026-12-15.docx",
+     "reason": "revised supplementary package (S3, S10, S11)"
+    },
+    {
      "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/MANUSCRIPT_AIM_revised_2026-12-15.docx",
      "reason": "revised manuscript (owner request: rewrite manuscript in the Drive folder)"
     },
     {
+     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/SUPPLEMENTARY_MATERIAL_revised_2026-12-15.pdf",
+     "reason": "render of the revised supplementary package"
+    },
+    {
      "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/MANUSCRIPT_AIM_revised_2026-12-15.pdf",
      "reason": "render of the revised manuscript"
+    },
+    {
+     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/BIORXIV_SUBMISSION/SUPPLEMENTARY_MATERIAL_revised_2026-12-15.pdf",
+     "reason": "revised preprint artifact (v1 left in place)"
+    },
+    {
+     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/BIORXIV_SUBMISSION/manuscript_complete_revised_2026-12-15.pdf",
+     "reason": "revised combined preprint artifact (v1 left in place)"
+    },
+    {
+     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/BIORXIV_SUBMISSION/MANUSCRIPT_AIM_revised_2026-12-15.pdf",
+     "reason": "revised preprint artifact (v1 left in place)"
     }
    ],
    "seed_call_sites": [

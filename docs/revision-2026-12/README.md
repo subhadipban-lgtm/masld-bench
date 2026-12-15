@@ -12,6 +12,7 @@ the figure and the consistency report so the claims can be checked without re-ru
 | Per-item predictions of the training-fold baselines (required for a paired test) | `ws2_reference_predictions_summary.json` |
 | Gene naming (Ensembl vs HGNC) x prompting (0-shot vs 5-shot) ablation | `ws4_ablation_results.tsv`, `ws4_ablation_contrasts.tsv`, `ws4_ablation_summary.json`, `figure_naming_prompting_ablation.png` / `.pdf` |
 | 5-shot arm with the exemplar representation aligned to the evaluation panel and recipe | `ws4_aligned_results.tsv`, `ws4_aligned_contrasts.tsv`, `ws4_aligned_summary.json`, `ws4_aligned_manifest.json` |
+| Figure for the aligned arm | `figure_aligned_5shot_arm.png` / `.pdf` |
 | Current models re-run at 2,048 output tokens with reasoning disabled | `ws11_frontier_published.tsv`, `ws11_frontier_summary.json` |
 | Cross-check of the derived tables and the claims | `ws6_verification_report.json` |
 | Full narrative | `revision-analysis-summary.md` |
