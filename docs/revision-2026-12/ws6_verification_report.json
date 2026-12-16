@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T11:10:45+00:00",
+ "generated_utc": "2026-12-16T14:28:39+00:00",
  "run_directory": "<workspace>",
  "run_started_local": "2026-12-14T17:06:55",
  "n_checks": 5,
@@ -623,7 +623,7 @@
      ],
      "complete_over_all_168_items_x_4_tasks": true
     },
-    "ws3_rerun_archives/validation/qwen3-0.6b-masld-v5__tissue__orig24_validate.jsonl": {
+    "ws3_rerun_archivesqwen3-0.6b-masld-v5__tissue__orig24_validate.jsonl (private data root; aggregate values only are published)": {
      "records": 32,
      "by_condition": {
       "frozen_zero_shot_ensembl": 32
@@ -635,7 +635,7 @@
       "local|NVIDIA A100-SXM4-80GB|python=3.13.18|torch=2.14.1+cu130|cuda=13.0|transformers=5.27.1|dtype=bfloat16|base=Qwen/Qwen3-0.6B|lora_sha16=b2ee8d9bc94ede00|decode=greedy|left_pad_batch<=8|batch_tokens<=32768|max_prompt_tokens=4096"
      ]
     },
-    "ws3_rerun_archives/validation/qwen3-0.6b-masld__tissue__orig30_validate.jsonl": {
+    "ws3_rerun_archivesqwen3-0.6b-masld__tissue__orig30_validate.jsonl (private data root; aggregate values only are published)": {
      "records": 32,
      "by_condition": {
       "frozen_zero_shot_ensembl": 32
@@ -647,7 +647,7 @@
       "local|NVIDIA A100-SXM4-80GB|python=3.13.18|torch=2.14.1+cu130|cuda=13.0|transformers=5.27.1|dtype=bfloat16|base=Qwen/Qwen3-0.6B|lora_sha16=2d5c96161e118779|decode=greedy|left_pad_batch<=8|batch_tokens<=32768|max_prompt_tokens=4096"
      ]
     },
-    "ws3_rerun_archives/validation/qwen3-1.7b-masld-v5__tissue__orig24_validate.jsonl": {
+    "ws3_rerun_archivesqwen3-1.7b-masld-v5__tissue__orig24_validate.jsonl (private data root; aggregate values only are published)": {
      "records": 32,
      "by_condition": {
       "frozen_zero_shot_ensembl": 32
@@ -659,7 +659,7 @@
       "local|NVIDIA A100-SXM4-80GB|python=3.13.18|torch=2.14.1+cu130|cuda=13.0|transformers=5.27.1|dtype=bfloat16|base=Qwen/Qwen3-1.7B|lora_sha16=cb0b274eaa2edfc2|decode=greedy|left_pad_batch<=8|batch_tokens<=32768|max_prompt_tokens=4096"
      ]
     },
-    "ws3_rerun_archives/validation/qwen3-1.7b-masld__tissue__orig30_validate.jsonl": {
+    "ws3_rerun_archivesqwen3-1.7b-masld__tissue__orig30_validate.jsonl (private data root; aggregate values only are published)": {
      "records": 32,
      "by_condition": {
       "frozen_zero_shot_ensembl": 32
@@ -732,9 +732,9 @@
    },
    "production_parser_unchanged": true,
    "release_checkout": {
-    "head": "9534fc1",
+    "head": "a11d7f6",
     "clean": true,
-    "head_reason": "revision: refreshed consistency report and summary"
+    "head_reason": "revision: aligned-arm figure published, report refreshed"
    },
    "files_written_outside_run_dir_since_start": [],
    "files_written_by_other_processes": [
@@ -742,39 +742,55 @@
    ],
    "deliverables_written_at_owner_request": [
     {
-     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/FINAL_AIM_SUBMISSION/README_FIRST.md",
+     "path": "<drive>/masld-llm/FINAL_AIM_SUBMISSION/README_FIRST.md",
      "reason": "pointer to the revised manuscript"
     },
     {
-     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/FINAL_AIM_SUBMISSION/02_AUTHOR_REVIEW_ONLY/MANUSCRIPT_REVISION_2026-12-15.md",
+     "path": "<drive>/masld-llm/FINAL_AIM_SUBMISSION/02_AUTHOR_REVIEW_ONLY/MANUSCRIPT_REVISION_2026-12-15.md",
      "reason": "amendment list for the author"
     },
     {
-     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/SUPPLEMENTARY_MATERIAL_revised_2026-12-15.docx",
-     "reason": "revised supplementary package (S3, S10, S11)"
+     "path": "<drive>/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/SUPPLEMENTARY_MATERIAL_revised_2026-12-15.docx",
+     "reason": "revised supplementary package (Tables S3-S4, Figures S10-S11)"
     },
     {
-     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/MANUSCRIPT_AIM_revised_2026-12-15.docx",
+     "path": "<drive>/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/MANUSCRIPT_AIM_revised_2026-12-15.docx",
      "reason": "revised manuscript (owner request: rewrite manuscript in the Drive folder)"
     },
     {
-     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/SUPPLEMENTARY_MATERIAL_revised_2026-12-15.pdf",
+     "path": "<drive>/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/SUPPLEMENTARY_MATERIAL_revised_2026-12-15.pdf",
      "reason": "render of the revised supplementary package"
     },
     {
-     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/MANUSCRIPT_AIM_revised_2026-12-15.pdf",
+     "path": "<drive>/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/MANUSCRIPT_AIM_revised_2026-12-15.pdf",
      "reason": "render of the revised manuscript"
     },
     {
-     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/BIORXIV_SUBMISSION/SUPPLEMENTARY_MATERIAL_revised_2026-12-15.pdf",
+     "path": "<drive>/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/figures_supplementary/Figure_S11.png",
+     "reason": "full-resolution file of new Supplementary Figure S11"
+    },
+    {
+     "path": "<drive>/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/figures_supplementary/Figure_S10.png",
+     "reason": "full-resolution file of new Supplementary Figure S10"
+    },
+    {
+     "path": "<drive>/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/figures_supplementary/Figure_S10.pdf",
+     "reason": "vector file of new Supplementary Figure S10"
+    },
+    {
+     "path": "<drive>/masld-llm/FINAL_AIM_SUBMISSION/01_JOURNAL_UPLOAD/figures_supplementary/Figure_S11.pdf",
+     "reason": "vector file of new Supplementary Figure S11"
+    },
+    {
+     "path": "<drive>/masld-llm/BIORXIV_SUBMISSION/SUPPLEMENTARY_MATERIAL_revised_2026-12-15.pdf",
      "reason": "revised preprint artifact (v1 left in place)"
     },
     {
-     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/BIORXIV_SUBMISSION/manuscript_complete_revised_2026-12-15.pdf",
+     "path": "<drive>/masld-llm/BIORXIV_SUBMISSION/manuscript_complete_revised_2026-12-15.pdf",
      "reason": "revised combined preprint artifact (v1 left in place)"
     },
     {
-     "path": "Library/CloudStorage/GoogleDrive-ami.subhadipbanerjee@gmail.com/My Drive/masld-llm/BIORXIV_SUBMISSION/MANUSCRIPT_AIM_revised_2026-12-15.pdf",
+     "path": "<drive>/masld-llm/BIORXIV_SUBMISSION/MANUSCRIPT_AIM_revised_2026-12-15.pdf",
      "reason": "revised preprint artifact (v1 left in place)"
     }
    ],

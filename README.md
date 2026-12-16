@@ -52,7 +52,7 @@ primary generalization evidence.
 
 ## Revision analyses (December 2026)
 
-The peer-review revision adds five analyses on the frozen archives. Aggregate tables, the figure and the
+Five analyses added in an internal revision of the preprint, computed on the frozen archives. Aggregate tables, the figure and the
 consistency report are in [`docs/revision-2026-12/`](docs/revision-2026-12/), with the full narrative in
 its `revision-analysis-summary.md`.
 

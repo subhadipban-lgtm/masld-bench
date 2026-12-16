@@ -1,6 +1,6 @@
 # Revision analyses (2026-12-15)
 
-Answers to peer review, computed on the frozen archives the release already ships. Every number here is
+Analyses added in an internal revision of the preprint, computed on the frozen archives the release already ships. Every number here is
 reproduced by a script in the private analysis workspace; this directory carries the aggregate tables,
 the figure and the consistency report so the claims can be checked without re-running models.
 

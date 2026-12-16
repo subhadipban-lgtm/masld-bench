@@ -1,4 +1,15 @@
-## Unreleased — peer-review revision analyses (2026-12-15)
+## Unreleased — additional analyses of the preprint (2026-12-15)
+
+Corrections to this section (2026-12-16):
+
+- `docs/revision-2026-12/figure_naming_prompting_ablation.png` and `.pdf` had been published as
+  text-decoded copies and could not be opened; both are replaced by the regenerated files.
+- `ws4_ablation_contrasts.tsv`: for `accuracy_gain` rows, `mean_condition` and `mean_reference` are
+  accuracies. They had held error rates, which read as the opposite of the paired estimate.
+- `ws6_verification_report.json` no longer carries the workspace owner's Drive account name in
+  reported paths.
+- Wording: these analyses were added in an internal revision of the preprint. The manuscript has not
+  been peer reviewed, and nothing here is a response to reviewers.
 
 - Added `docs/revision-2026-12/` with the revision tables, the naming-by-prompting figure and the
   consistency report. Aggregate numbers only: no per-sample predictions, prompt text or responses.

@@ -1,6 +1,6 @@
 # MASLD-Bench major-revision analysis - summary of run `v4-revision-run`
 
-Generated 2026-12-15T10:39:26+00:00 from the outputs of ws1-ws6. Frozen benchmark: `v3-freeze-17`; global seed 20260929; 2,000-resample bootstrap; exact McNemar tests; paired MAE differences against the training-fold median. All new files are under `revisions/v4-revision-run/`; the frozen prompt directories, response archives and release checkout were read only (verified in Section 6). The five reviewer comments were not supplied with the analysis plan, so each section below is keyed to the reviewer requirement as the plan states it.
+Generated 2026-12-16T14:27:19+00:00 from the outputs of ws1-ws6. Frozen benchmark: `v3-freeze-17`; global seed 20260929; 2,000-resample bootstrap; exact McNemar tests; paired MAE differences against the training-fold median. All new files are under `revisions/v4-revision-run/`; the frozen prompt directories, response archives and release checkout were read only (verified in Section 6). The five reviewer comments were not supplied with the analysis plan, so each section below is keyed to the reviewer requirement as the plan states it.
 
 ## 0. Status at a glance
 
@@ -479,9 +479,9 @@ Files: `ws11_frontier_published.tsv`, `ws11_frontier_summary.json`, `ws3_rerun_a
 |---|---|---|
 | No v6/v7 checkpoint in primary tissue tables | PASS | 0 violations; diagnostic tables keep the exposed rows explicitly labelled |
 | Denominators | PASS | MB-2001 = 163, MB-2002 = 163, MB-2005 = 162, MB-2006 = 163, MB-2003 = 300, MB-8901 = 112, MB-8911 = 179 (recomputed from the frozen archives) |
-| Provenance of new response records | PASS | 48 archives; every record has provider_model_id, finish_reason, prompt_sha256 and the full schema; 13,356/13,356 planned API requests hash to a frozen prompt |
+| Provenance of new response records | PASS | 52 archives; every record has provider_model_id, finish_reason, prompt_sha256 and the full schema; 13,356/13,356 planned API requests hash to a frozen prompt |
 | Figures | PASS | ws2_tissue_llm_vs_classical: 300 dpi, 4950x2580 px, 0 overlaps, 0 clipped; ws4_ablation_comparison: 300 dpi, 5280x2220 px, 0 overlaps, 0 clipped |
-| Guardrails | PASS | 26 frozen corpora and 67 frozen archives byte-identical to the Phase 0 inventory; production parser hash unchanged; release checkout clean at 7e9e3bb; nothing written outside the run directory; every seed call site uses 20260929; bootstrap 2,000; API gate: approval recorded (True), 39 Q1-tier archives; exemplars disjoint |
+| Guardrails | PASS | 26 frozen corpora and 67 frozen archives byte-identical to the Phase 0 inventory; production parser hash unchanged; release checkout clean at a11d7f6; nothing written outside the run directory; every seed call site uses 20260929; bootstrap 2,000; API gate: approval recorded (True), 43 Q1-tier archives; exemplars disjoint |
 
 Reproduce with `.venv/bin/python scripts/ws6_verify_consistency.py` (exit code 0 when all checks pass). One file outside the run directory changes during the session and is not written by this work: `logs/autopilot_stderr.log`, appended by the LaunchAgent `com.masld.autopilot`, which fails on every run because `scripts/autopilot.sh` no longer exists.
 

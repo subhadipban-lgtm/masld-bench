@@ -27,11 +27,15 @@
   "api__anthropic__claude-sonnet-4.5__ws4_MB-2005__ensembl_0shot__s2048.jsonl",
   "api__anthropic__claude-sonnet-4.5__ws4_MB-2005__hgnc_0shot__s2048.jsonl",
   "api__deepseek-v4-flash__ws4_MB-2001__ensembl_5shot__s2048_noreason.jsonl",
+  "api__deepseek-v4-flash__ws4_MB-2001__ensembl_5shot_aligned__s2048_noreason.jsonl",
   "api__deepseek-v4-flash__ws4_MB-2001__hgnc_0shot__s2048_noreason.jsonl",
   "api__deepseek-v4-flash__ws4_MB-2001__hgnc_5shot__s2048_noreason.jsonl",
+  "api__deepseek-v4-flash__ws4_MB-2001__hgnc_5shot_aligned__s2048_noreason.jsonl",
   "api__deepseek-v4-flash__ws4_MB-2005__ensembl_5shot__s2048_noreason.jsonl",
+  "api__deepseek-v4-flash__ws4_MB-2005__ensembl_5shot_aligned__s2048_noreason.jsonl",
   "api__deepseek-v4-flash__ws4_MB-2005__hgnc_0shot__s2048_noreason.jsonl",
   "api__deepseek-v4-flash__ws4_MB-2005__hgnc_5shot__s2048_noreason.jsonl",
+  "api__deepseek-v4-flash__ws4_MB-2005__hgnc_5shot_aligned__s2048_noreason.jsonl",
   "api__glm-5.2__ws4_MB-2001__hgnc_0shot__s2048_noreason.jsonl",
   "api__openai__gpt-4.1__ws4_MB-2001__ensembl_0shot__s2048.jsonl",
   "api__openai__gpt-4.1__ws4_MB-2001__ensembl_5shot__s2048.jsonl",
@@ -149,8 +153,8 @@
    "n_better": 17,
    "n_worse": 9,
    "exact_sign_p": 0.16863754391670227,
-   "mean_condition": 0.5644171779141104,
-   "mean_reference": 0.6134969325153374,
+   "mean_condition": 0.4355828220858896,
+   "mean_reference": 0.38650306748466257,
    "mcnemar_b_condition_only_correct": 17,
    "mcnemar_c_reference_only_correct": 9,
    "mcnemar_p": 0.16863754391670227
@@ -169,8 +173,8 @@
    "n_better": 8,
    "n_worse": 10,
    "exact_sign_p": 0.8145294189453125,
-   "mean_condition": 0.6257668711656442,
-   "mean_reference": 0.6134969325153374,
+   "mean_condition": 0.3742331288343558,
+   "mean_reference": 0.38650306748466257,
    "mcnemar_b_condition_only_correct": 8,
    "mcnemar_c_reference_only_correct": 10,
    "mcnemar_p": 0.8145294189453125
@@ -189,8 +193,8 @@
    "n_better": 6,
    "n_worse": 16,
    "exact_sign_p": 0.052478790283203125,
-   "mean_condition": 0.6257668711656442,
-   "mean_reference": 0.5644171779141104,
+   "mean_condition": 0.3742331288343558,
+   "mean_reference": 0.4355828220858896,
    "mcnemar_b_condition_only_correct": 6,
    "mcnemar_c_reference_only_correct": 16,
    "mcnemar_p": 0.052478790283203125
@@ -213,8 +217,8 @@
    "n_better": 53,
    "n_worse": 97,
    "exact_sign_p": 0.0004097727655174,
-   "mean_condition": 0.6134969325153374,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.38650306748466257,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "Claude Sonnet 4.5",
@@ -234,8 +238,8 @@
    "n_better": 53,
    "n_worse": 89,
    "exact_sign_p": 0.003171867790530157,
-   "mean_condition": 0.5644171779141104,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.4355828220858896,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "Claude Sonnet 4.5",
@@ -255,8 +259,8 @@
    "n_better": 56,
    "n_worse": 102,
    "exact_sign_p": 0.00031456796621816697,
-   "mean_condition": 0.6257668711656442,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.3742331288343558,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "Claude Sonnet 4.5",
@@ -382,8 +386,8 @@
    "n_better": 21,
    "n_worse": 26,
    "exact_sign_p": 0.5600646295802106,
-   "mean_condition": 0.6134969325153374,
-   "mean_reference": 0.5828220858895705,
+   "mean_condition": 0.38650306748466257,
+   "mean_reference": 0.4171779141104295,
    "mcnemar_b_condition_only_correct": 21,
    "mcnemar_c_reference_only_correct": 26,
    "mcnemar_p": 0.5600646295802106
@@ -402,8 +406,8 @@
    "n_better": 19,
    "n_worse": 27,
    "exact_sign_p": 0.3019956131896606,
-   "mean_condition": 0.6319018404907976,
-   "mean_reference": 0.5828220858895705,
+   "mean_condition": 0.36809815950920244,
+   "mean_reference": 0.4171779141104295,
    "mcnemar_b_condition_only_correct": 19,
    "mcnemar_c_reference_only_correct": 27,
    "mcnemar_p": 0.3019956131896606
@@ -422,8 +426,8 @@
    "n_better": 20,
    "n_worse": 31,
    "exact_sign_p": 0.16077960181198847,
-   "mean_condition": 0.6503067484662577,
-   "mean_reference": 0.5828220858895705,
+   "mean_condition": 0.3496932515337423,
+   "mean_reference": 0.4171779141104295,
    "mcnemar_b_condition_only_correct": 20,
    "mcnemar_c_reference_only_correct": 31,
    "mcnemar_p": 0.16077960181198847
@@ -442,8 +446,8 @@
    "n_better": 21,
    "n_worse": 24,
    "exact_sign_p": 0.765991824244793,
-   "mean_condition": 0.6319018404907976,
-   "mean_reference": 0.6134969325153374,
+   "mean_condition": 0.36809815950920244,
+   "mean_reference": 0.38650306748466257,
    "mcnemar_b_condition_only_correct": 21,
    "mcnemar_c_reference_only_correct": 24,
    "mcnemar_p": 0.765991824244793
@@ -462,8 +466,8 @@
    "n_better": 2,
    "n_worse": 8,
    "exact_sign_p": 0.109375,
-   "mean_condition": 0.6503067484662577,
-   "mean_reference": 0.6134969325153374,
+   "mean_condition": 0.3496932515337423,
+   "mean_reference": 0.38650306748466257,
    "mcnemar_b_condition_only_correct": 2,
    "mcnemar_c_reference_only_correct": 8,
    "mcnemar_p": 0.109375
@@ -482,8 +486,8 @@
    "n_better": 18,
    "n_worse": 21,
    "exact_sign_p": 0.7492586247608418,
-   "mean_condition": 0.6503067484662577,
-   "mean_reference": 0.6319018404907976,
+   "mean_condition": 0.3496932515337423,
+   "mean_reference": 0.36809815950920244,
    "mcnemar_b_condition_only_correct": 18,
    "mcnemar_c_reference_only_correct": 21,
    "mcnemar_p": 0.7492586247608418
@@ -506,8 +510,8 @@
    "n_better": 35,
    "n_worse": 74,
    "exact_sign_p": 0.0002374680146274881,
-   "mean_condition": 0.5828220858895705,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.4171779141104295,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "GPT-4.1",
@@ -527,8 +531,8 @@
    "n_better": 55,
    "n_worse": 99,
    "exact_sign_p": 0.0004897931192734437,
-   "mean_condition": 0.6134969325153374,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.38650306748466257,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "GPT-4.1",
@@ -548,8 +552,8 @@
    "n_better": 36,
    "n_worse": 83,
    "exact_sign_p": 1.9611841673751263e-05,
-   "mean_condition": 0.6319018404907976,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.36809815950920244,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "GPT-4.1",
@@ -569,8 +573,8 @@
    "n_better": 54,
    "n_worse": 104,
    "exact_sign_p": 8.548342922070594e-05,
-   "mean_condition": 0.6503067484662577,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.3496932515337423,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "GPT-4.1",
@@ -1077,8 +1081,8 @@
    "n_better": 11,
    "n_worse": 24,
    "exact_sign_p": 0.040959591511636986,
-   "mean_condition": 0.4233128834355828,
-   "mean_reference": 0.34355828220858897,
+   "mean_condition": 0.5766871165644172,
+   "mean_reference": 0.656441717791411,
    "mcnemar_b_condition_only_correct": 11,
    "mcnemar_c_reference_only_correct": 24,
    "mcnemar_p": 0.040959591511636986
@@ -1097,8 +1101,8 @@
    "n_better": 22,
    "n_worse": 61,
    "exact_sign_p": 2.1806574627155318e-05,
-   "mean_condition": 0.5828220858895705,
-   "mean_reference": 0.34355828220858897,
+   "mean_condition": 0.4171779141104295,
+   "mean_reference": 0.656441717791411,
    "mcnemar_b_condition_only_correct": 22,
    "mcnemar_c_reference_only_correct": 61,
    "mcnemar_p": 2.1806574627155318e-05
@@ -1117,8 +1121,8 @@
    "n_better": 55,
    "n_worse": 103,
    "exact_sign_p": 0.00016616729130786221,
-   "mean_condition": 0.6380368098159509,
-   "mean_reference": 0.34355828220858897,
+   "mean_condition": 0.3619631901840491,
+   "mean_reference": 0.656441717791411,
    "mcnemar_b_condition_only_correct": 55,
    "mcnemar_c_reference_only_correct": 103,
    "mcnemar_p": 0.00016616729130786221
@@ -1137,8 +1141,8 @@
    "n_better": 19,
    "n_worse": 45,
    "exact_sign_p": 0.0015627893448280279,
-   "mean_condition": 0.5828220858895705,
-   "mean_reference": 0.4233128834355828,
+   "mean_condition": 0.4171779141104295,
+   "mean_reference": 0.5766871165644172,
    "mcnemar_b_condition_only_correct": 19,
    "mcnemar_c_reference_only_correct": 45,
    "mcnemar_p": 0.0015627893448280279
@@ -1157,8 +1161,8 @@
    "n_better": 45,
    "n_worse": 80,
    "exact_sign_p": 0.002226488347320252,
-   "mean_condition": 0.6380368098159509,
-   "mean_reference": 0.4233128834355828,
+   "mean_condition": 0.3619631901840491,
+   "mean_reference": 0.5766871165644172,
    "mcnemar_b_condition_only_correct": 45,
    "mcnemar_c_reference_only_correct": 80,
    "mcnemar_p": 0.002226488347320252
@@ -1177,8 +1181,8 @@
    "n_better": 35,
    "n_worse": 44,
    "exact_sign_p": 0.3681876338306311,
-   "mean_condition": 0.6380368098159509,
-   "mean_reference": 0.5828220858895705,
+   "mean_condition": 0.3619631901840491,
+   "mean_reference": 0.4171779141104295,
    "mcnemar_b_condition_only_correct": 35,
    "mcnemar_c_reference_only_correct": 44,
    "mcnemar_p": 0.3681876338306311
@@ -1201,8 +1205,8 @@
    "n_better": 1,
    "n_worse": 1,
    "exact_sign_p": 1.0,
-   "mean_condition": 0.34355828220858897,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.656441717791411,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "Qwen3-1.7B v5",
@@ -1222,8 +1226,8 @@
    "n_better": 12,
    "n_worse": 25,
    "exact_sign_p": 0.04703102743951604,
-   "mean_condition": 0.4233128834355828,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.5766871165644172,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "Qwen3-1.7B v5",
@@ -1243,8 +1247,8 @@
    "n_better": 23,
    "n_worse": 62,
    "exact_sign_p": 2.7713609491245692e-05,
-   "mean_condition": 0.5828220858895705,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.4171779141104295,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "Qwen3-1.7B v5",
@@ -1264,8 +1268,8 @@
    "n_better": 56,
    "n_worse": 104,
    "exact_sign_p": 0.00018309649451365078,
-   "mean_condition": 0.6380368098159509,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.3619631901840491,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "Qwen3-1.7B v5",
@@ -1772,8 +1776,8 @@
    "n_better": 15,
    "n_worse": 16,
    "exact_sign_p": 1.0,
-   "mean_condition": 0.34355828220858897,
-   "mean_reference": 0.3374233128834356,
+   "mean_condition": 0.656441717791411,
+   "mean_reference": 0.6625766871165644,
    "mcnemar_b_condition_only_correct": 15,
    "mcnemar_c_reference_only_correct": 16,
    "mcnemar_p": 1.0
@@ -1792,8 +1796,8 @@
    "n_better": 39,
    "n_worse": 85,
    "exact_sign_p": 4.410029455394904e-05,
-   "mean_condition": 0.6196319018404908,
-   "mean_reference": 0.3374233128834356,
+   "mean_condition": 0.3803680981595092,
+   "mean_reference": 0.6625766871165644,
    "mcnemar_b_condition_only_correct": 39,
    "mcnemar_c_reference_only_correct": 85,
    "mcnemar_p": 4.410029455394904e-05
@@ -1812,8 +1816,8 @@
    "n_better": 45,
    "n_worse": 70,
    "exact_sign_p": 0.024793536339643648,
-   "mean_condition": 0.49079754601226994,
-   "mean_reference": 0.3374233128834356,
+   "mean_condition": 0.50920245398773,
+   "mean_reference": 0.6625766871165644,
    "mcnemar_b_condition_only_correct": 45,
    "mcnemar_c_reference_only_correct": 70,
    "mcnemar_p": 0.024793536339643648
@@ -1832,8 +1836,8 @@
    "n_better": 28,
    "n_worse": 73,
    "exact_sign_p": 8.635781314660544e-06,
-   "mean_condition": 0.6196319018404908,
-   "mean_reference": 0.34355828220858897,
+   "mean_condition": 0.3803680981595092,
+   "mean_reference": 0.656441717791411,
    "mcnemar_b_condition_only_correct": 28,
    "mcnemar_c_reference_only_correct": 73,
    "mcnemar_p": 8.635781314660544e-06
@@ -1852,8 +1856,8 @@
    "n_better": 34,
    "n_worse": 58,
    "exact_sign_p": 0.01602027478889998,
-   "mean_condition": 0.49079754601226994,
-   "mean_reference": 0.34355828220858897,
+   "mean_condition": 0.50920245398773,
+   "mean_reference": 0.656441717791411,
    "mcnemar_b_condition_only_correct": 34,
    "mcnemar_c_reference_only_correct": 58,
    "mcnemar_p": 0.01602027478889998
@@ -1872,8 +1876,8 @@
    "n_better": 41,
    "n_worse": 20,
    "exact_sign_p": 0.009853448195259268,
-   "mean_condition": 0.49079754601226994,
-   "mean_reference": 0.6196319018404908,
+   "mean_condition": 0.50920245398773,
+   "mean_reference": 0.3803680981595092,
    "mcnemar_b_condition_only_correct": 41,
    "mcnemar_c_reference_only_correct": 20,
    "mcnemar_p": 0.009853448195259268
@@ -1896,8 +1900,8 @@
    "n_better": 2,
    "n_worse": 1,
    "exact_sign_p": 1.0,
-   "mean_condition": 0.3374233128834356,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.6625766871165644,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "DeepSeek V4 Flash",
@@ -1917,8 +1921,8 @@
    "n_better": 17,
    "n_worse": 17,
    "exact_sign_p": 1.0,
-   "mean_condition": 0.34355828220858897,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.656441717791411,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "DeepSeek V4 Flash",
@@ -1938,8 +1942,8 @@
    "n_better": 41,
    "n_worse": 86,
    "exact_sign_p": 8.062198145397705e-05,
-   "mean_condition": 0.6196319018404908,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.3803680981595092,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "DeepSeek V4 Flash",
@@ -1959,8 +1963,8 @@
    "n_better": 47,
    "n_worse": 71,
    "exact_sign_p": 0.03378817547182585,
-   "mean_condition": 0.49079754601226994,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.50920245398773,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "DeepSeek V4 Flash",
@@ -2467,8 +2471,8 @@
    "n_better": 32,
    "n_worse": 15,
    "exact_sign_p": 0.018623836615006432,
-   "mean_condition": 0.39263803680981596,
-   "mean_reference": 0.49693251533742333,
+   "mean_condition": 0.6073619631901841,
+   "mean_reference": 0.5030674846625767,
    "mcnemar_b_condition_only_correct": 32,
    "mcnemar_c_reference_only_correct": 15,
    "mcnemar_p": 0.018623836615006432
@@ -2491,8 +2495,8 @@
    "n_better": 4,
    "n_worse": 29,
    "exact_sign_p": 1.0928604751825333e-05,
-   "mean_condition": 0.49693251533742333,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.5030674846625767,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "GLM-5.2",
@@ -2512,8 +2516,8 @@
    "n_better": 19,
    "n_worse": 27,
    "exact_sign_p": 0.3019956131896606,
-   "mean_condition": 0.39263803680981596,
-   "mean_reference": 0.34355828220858897
+   "mean_condition": 0.6073619631901841,
+   "mean_reference": 0.656441717791411
   },
   {
    "model": "GLM-5.2",
@@ -2554,5 +2558,5 @@
    "mean_reference": 1.0123456790123457
   }
  ],
- "caveat": "Effects are identified within a model only: the API models answer with a schema-constrained JSON object and the local arm in free text, so cells are never compared across models. A frozen-archive reference (where one remains) was produced at the original token budget and is the archived zero-shot behaviour, not a re-run."
+ "caveat": "Effects are identified within a model only: the API models answer with a schema-constrained JSON object and the local arm in free text, so cells are never compared across models. A frozen-archive reference (where one remains) was produced at the original token budget and is the archived zero-shot behaviour, not a re-run. The 5-shot exemplar blocks share only 4 of 200 panel genes with the evaluation prompts and carry a different standardisation (z within their own panel, mean 0, SD 1, against the evaluation prompts' z across the full measured feature space, panel mean about +0.8, zero-count floor about -0.6), so the 5-shot cells measure a cross-representation perturbation and not a clean few-shot effect; the aligned re-run (ws4_aligned_*) re-renders the same exemplars on the evaluation representation."
 }
