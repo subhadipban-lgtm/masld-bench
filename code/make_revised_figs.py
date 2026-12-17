@@ -56,7 +56,7 @@ plt.rcParams.update({
 
 
 def fig6():
-    """Signal concentration under three preprocessing contracts, with intervals."""
+    """Signal concentration under three preprocessing procedures, with intervals."""
     nt = json.loads((REV / "analysis/v2_corrections.json").read_text())["part7_nested_topk"]
     ks = nt["k"]
     C = nt["contracts"]
@@ -74,8 +74,9 @@ def fig6():
                     fmt=fmt, color=col, ms=3.5, lw=1.1, elinewidth=0.6, capsize=1.6,
                     alpha=0.95, label=lab)
     ax.axhline(nt["majority"], ls=(0, (2, 2)), color=RED, lw=0.8)
-    ax.text(200, nt["majority"] + 0.003, "majority 0.714", fontsize=5.6, color=RED,
-            ha="right", va="bottom")
+    # centred between k = 10 and k = 20, clear of the error bars (x = 10, 20) and of the series lines (y < 0.70 there)
+    ax.text(14.1, nt["majority"] + 0.003, "majority 0.714", fontsize=5.6, color=RED,
+            ha="center", va="bottom")
     ax.set_xscale("log")
     ax.set_xticks(ks)
     ax.set_xticklabels([str(k) for k in ks])
@@ -83,7 +84,7 @@ def fig6():
     ax.set_ylabel("Out-of-fold accuracy")
     ax.set_ylim(0.53, 0.85)
     ax.legend(frameon=False, fontsize=5.2, loc="lower left")
-    ax.set_title("Plasma reference cohort: every contract's interval spans the majority rate",
+    ax.set_title("Plasma reference cohort: every procedure's interval spans the majority rate",
                  loc="left", fontsize=6.8, pad=6)
     fig.savefig(OUT / "Figure_6_concentration_corrected.png")
     plt.close(fig)

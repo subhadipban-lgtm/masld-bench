@@ -43,7 +43,8 @@ REN = {
  'openai__gpt-5.6-luna':'GPT-5.6 Luna','qwen__qwen-2.5-72b-instruct':'Qwen2.5 72B',
  'qwen__qwen3-235b-a22b-2507':'Qwen3 235B','qwen3-0.6b-masld':'Qwen3-0.6B v3',
  'qwen3-0.6b-masld-v5':'Qwen3-0.6B v5','qwen3-1.7b-masld':'Qwen3-1.7B v3',
- 'qwen3-1.7b-masld-v5':'Qwen3-1.7B v5','inception__mercury-2.5':'Mercury-2.5'}
+ 'qwen3-1.7b-masld-v5':'Qwen3-1.7B v5','inception__mercury-2.5':'Mercury-2.5',
+ 'qwen3-1.7b-masld-v6':'Qwen3-1.7B v6','qwen3-8b-masld-v7':'Qwen3-8B v7'}
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':7,'savefig.dpi':300,'savefig.bbox':'tight','savefig.pad_inches':0.04,'axes.spines.top':False,'axes.spines.right':False})
 summary = list(csv.DictReader(open(AUD/'tissue_eligible_summary.tsv'), delimiter='\t'))
 ranks = list(csv.DictReader(open(AUD/'tissue_eligible_ranks.tsv'), delimiter='\t'))
@@ -127,7 +128,8 @@ for i,(acc,name,lo,hi,kind,sens) in enumerate(rows_b):
 axes[1].set_yticks(y);axes[1].set_yticklabels([r[1] for r in rows_b],fontsize=5.9)
 axes[1].axvline(.7143,ls=(0,(2,2)),color=GREY,lw=.7);axes[1].axvline(.7232,ls='-',color=RED,lw=.8,alpha=.85)
 axes[1].text(.7143,-.62,'majority 0.714',rotation=90,fontsize=5.3,color='#555555',va='bottom',ha='right')
-axes[1].text(.7232,len(rows_b)-.4,'logreg 0.723',rotation=90,fontsize=5.3,color=RED,va='top',ha='left')
+# both reference labels sit in the clear strip under the lowest rows, each on the far side of its line
+axes[1].text(.7232,-.62,'logreg 0.723',rotation=90,fontsize=5.3,color=RED,va='bottom',ha='left')
 axes[1].set_title('B  Plasma cfRNA, binary (MB-8901)',loc='left',pad=7,fontsize=7)
 axes[1].set_xlabel("Accuracy  (× = model never answered 'yes'; red = evaluation failed)")
 axes[1].set_xlim(0,1.02);axes[1].set_ylim(-.8,len(rows_b)-.2)
@@ -233,11 +235,13 @@ for ax,task,title,maj,gkey in [
         ax.hlines(i,lo,hi,color=c,lw=.6,alpha=.5);ax.scatter(acc,i,s=13,c=c,marker='x' if sens==0 else 'o')
     ax.set_yticks(y);ax.set_yticklabels([r[1] for r in rr],fontsize=5.6)
     ax.axvline(maj,ls=(0,(2,2)),color=GREY,lw=.7)
-    ax.text(maj,-.62,f'majority {maj:.3f}',rotation=90,fontsize=5.3,color='#555555',va='bottom',ha='right')
     g=gate.get(gkey,{})
+    # reference labels sit in the clear strip under the lowest rows, each on the far side of its line
+    majority_is_left=not g or g['accuracy']>maj
+    ax.text(maj,-.62,f'majority {maj:.3f}',rotation=90,fontsize=5.3,color='#555555',va='bottom',ha='right' if majority_is_left else 'left')
     if g:
         ax.axvline(g['accuracy'],ls='-',color=RED,lw=.8,alpha=.85)
-        ax.text(g['accuracy'],len(rr)-.4,f"logreg {g['accuracy']:.3f}",rotation=90,fontsize=5.3,color=RED,va='top',ha='left')
+        ax.text(g['accuracy'],-.62,f"logreg {g['accuracy']:.3f}",rotation=90,fontsize=5.3,color=RED,va='bottom',ha='left' if majority_is_left else 'right')
     ax.set_title(title,loc='left',pad=7,fontsize=6.4);ax.set_xlabel("Accuracy  (× = never answered 'yes'; red = evaluation failed)")
     ax.set_xlim(0,1.02);ax.set_ylim(-.8,len(rr)-.2)
 fig.savefig(SUP/'Figure_S3.png');plt.close(fig)
