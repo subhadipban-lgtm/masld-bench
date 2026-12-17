@@ -48,7 +48,13 @@ TASKS = {
                 "majority": 0.264, "chance": 0.2, "n": 163},
     "MB-2003": {"name": "Pairwise case-comparison (item sets differ per model)",
                 "kind": "pairwise", "metric": "accuracy",
-                "majority": None, "chance": None, "n": None},
+                "majority": None, "chance": None, "n": None,
+                # Measured share of gold answer "A" per manifest, from the frozen
+                # corpus joined to each manifest's item keys (2026-12-17 audit):
+                # a fixed presentation order gives a constant-answer baseline.
+                "majority_by_manifest": {"pairwise_manifest_1": 0.547,
+                                         "pairwise_manifest_2": 0.500,
+                                         "pairwise_manifest_3": 0.527}},
     "MB-2005": {"name": "Fibrosis-stage regression (0–4)",
                 "kind": "regression", "metric": "mae",
                 "majority": None, "chance": None, "n": 162},
@@ -58,7 +64,10 @@ TASKS = {
 }
 PAIRWISE_NOTE = ("MB-2003 item sets differ per model family (14 models on 300 shared items; "
                  "DeepSeek and Nemotron on 258 in-corpus items; Gemini 2.5 Pro on 414 items). "
-                 "Cells are not comparable across the three manifest groups.")
+                 "Cells are not comparable across the three manifest groups. Presentation order "
+                 "follows data order in the released freeze, so a constant answer has a measured "
+                 "baseline per manifest: always-A scores 0.547 (manifest 1), 0.500 (manifest 2), "
+                 "0.527 (manifest 3).")
 
 def num(x):
     if x is None or x == "":

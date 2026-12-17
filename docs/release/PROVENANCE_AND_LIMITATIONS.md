@@ -69,3 +69,25 @@ No v6/v7 MB-40xx response archives were found.
 current analysis artifacts. Legacy leaderboards and older analysis JSON files
 are historical snapshots, not current result authority. See
 `results/RESULTS_AUTHORITY.md`.
+
+## Measured partition overlap and positional audit
+
+The overlap statements above are scoped to the MB-20xx test surface. Measured on the
+rendered corpora (`scripts/partition_check.py`, `scripts/prompt_audit.py`), two
+corrections apply.
+
+The staged training pool shares its 168 donors with **every** MB-40xx geometric test
+variant as well as with MB-20xx. Eligibility exclusions therefore have to cover both
+evaluation families, as the three excluded checkpoints in fact do.
+
+MB-20xx and MB-40xx also share those same 168 test donors, so their scores are two
+task families over one set of records rather than independent measurements.
+
+Pairwise presentation order follows data order in this freeze and carries a
+positional prior: answering `B` unconditionally scores 63.7% on MB-11003 and
+answering `A` scores 54.0% on MB-2003. Constant-predictor rates above 60% apply to 19
+of 79 task/file rows, most severely MB-8812 at 93.8%. Report these baselines beside
+accuracy.
+
+Full detail, including what the audit does not cover, is in `docs/LEAKAGE_AUDIT.md`
+with per-task rows in `results/tables/leakage_audit.tsv`.

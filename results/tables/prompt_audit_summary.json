@@ -1,0 +1,159 @@
+{
+ "tokenizer": "tiktoken:cl100k_base",
+ "n_files": 26,
+ "n_tasks": 79,
+ "n_items": 109020,
+ "max_tok": 2653,
+ "identifier_exposed": [],
+ "label_asserted": [],
+ "symbol_exposed": [],
+ "duplicates": [
+  {
+   "task": "MB-6301",
+   "file": "MB-63xx_drugcentral_affinity_train.jsonl.gz",
+   "count": 26
+  }
+ ],
+ "majority_baseline_over_60pct": [
+  {
+   "task": "MB-1001",
+   "file": "MB-10xx_liver_train.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.7778
+  },
+  {
+   "task": "MB-11001",
+   "file": "MB-11xx_external_train.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.8346
+  },
+  {
+   "task": "MB-11003",
+   "file": "MB-11xx_external_train.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "B",
+   "baseline": 0.6374
+  },
+  {
+   "task": "MB-1211",
+   "file": "MB-12xx_staged_train.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.7949
+  },
+  {
+   "task": "MB-2001",
+   "file": "MB-20xx_liver_test.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.6607
+  },
+  {
+   "task": "MB-3002",
+   "file": "MB-30xx_dnam_train.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "50s",
+   "baseline": 0.625
+  },
+  {
+   "task": "MB-4001",
+   "file": "MB-40xx_geo_kshot2_balanced_test.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.6607
+  },
+  {
+   "task": "MB-4001",
+   "file": "MB-40xx_geo_kshot4_balanced_test.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.6607
+  },
+  {
+   "task": "MB-4001",
+   "file": "MB-40xx_geo_kshot4_random_test.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.6607
+  },
+  {
+   "task": "MB-4001",
+   "file": "MB-40xx_geo_kshot8_balanced_test.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.6607
+  },
+  {
+   "task": "MB-4001",
+   "file": "MB-40xx_geo_test.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.6607
+  },
+  {
+   "task": "MB-4001",
+   "file": "MB-40xx_geo_train.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.7778
+  },
+  {
+   "task": "MB-8501",
+   "file": "MB-85xx_progression_test.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "stable",
+   "baseline": 0.9038
+  },
+  {
+   "task": "MB-8505",
+   "file": "MB-85xx_progression_test.jsonl.gz",
+   "answer_type": "numeric",
+   "top_answer": "1",
+   "baseline": 0.9038
+  },
+  {
+   "task": "MB-8812",
+   "file": "MB-88xx_drugseq_train.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "yes",
+   "baseline": 0.9375
+  },
+  {
+   "task": "MB-8921",
+   "file": "MB-89xx_plasmacf_amcvar_test.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.6759
+  },
+  {
+   "task": "MB-8901",
+   "file": "MB-89xx_plasmacf_test.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.7143
+  },
+  {
+   "task": "MB-8001",
+   "file": "MB-8xxx_fujiwara_train.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "yes",
+   "baseline": 0.8824
+  },
+  {
+   "task": "MB-9001",
+   "file": "MB-9xxx_fujiwara_KU_test.jsonl.gz",
+   "answer_type": "categorical",
+   "top_answer": "no",
+   "baseline": 0.6071
+  }
+ ],
+ "checks_not_covered_here": [
+  "value parity: requires source matrices (see revision ws1_prompt_metadata_audit.json)",
+  "partition integrity: requires unit-to-partition mapping (see docs/LEAKAGE_AUDIT.md)",
+  "binary answer leakage: undetectable by string scan; relies on value parity",
+  "numeric answer leakage: undetectable by string scan; relies on value parity",
+  "annotation-release drift: no external annotation layer is used in these prompts"
+ ]
+}

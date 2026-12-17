@@ -29,3 +29,13 @@ must not be cited as current results. Result files whose names imply scores
 `v3_geo_ablation.json`, `leaderboard.csv.bak-*`) were removed as
 pre-correction. Contents imported from the `masld-llm-bench` workspace on
 2026-11-23 follow the same policy; see `MIGRATION_FROM_MASLD_LLM_BENCH.md`.
+
+Additionally, 31 regression rows in `results/leaderboard.csv` carry physically
+impossible MAE values (up to 5.95e+26) because that export never excluded
+out-of-domain predictions — a model answering `100000000000000000000000000000`
+for a 0–8 NAS item produced a 1e26-class MAE. Affected rows include eligible
+frontier models on the cfRNA regression tasks (MB-8905/8915/8925). The
+domain-filtered value for every model/task row is in
+`results/tables/balanced_metrics.csv`, which applies the same in-domain
+convention as `analysis/rescore_tissue_eligible.py`. See
+`docs/LEAKAGE_AUDIT.md` for the full cross-check.

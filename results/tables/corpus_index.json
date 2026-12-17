@@ -1,0 +1,575 @@
+{
+ "MB-10xx_liver_train.jsonl.gz": {
+  "meta": {
+   "n_records": 3928,
+   "seed": 20260929,
+   "built": "2026-09-29",
+   "builder": "kamzolas SANYAL+UCAM",
+   "genes_single": 200,
+   "genes_pair": 100,
+   "counts_sha": "994877c56c42d8a3"
+  },
+  "n_items": 3928,
+  "tasks": [
+   "MB-1001",
+   "MB-1002",
+   "MB-1003",
+   "MB-1005",
+   "MB-1006"
+  ],
+  "n_samples": 3523
+ },
+ "MB-11xx_external_train.jsonl.gz": {
+  "meta": {
+   "n_records": 5575,
+   "seed": 20260929,
+   "built": "2026-09-29",
+   "builder": "external tier-1 cohorts, gene-symbol space (probe->gene via GPL tables)",
+   "fix": "freeze-4: unified gene space; probe IDs eliminated"
+  },
+  "n_items": 5575,
+  "tasks": [
+   "MB-11001",
+   "MB-11002",
+   "MB-11003",
+   "MB-11005",
+   "MB-11006",
+   "MB-1106"
+  ],
+  "n_samples": 4972
+ },
+ "MB-12xx_staged_train.jsonl.gz": {
+  "meta": {
+   "n_records": 1196,
+   "seed": 20260929,
+   "built": "2026-10-19",
+   "builder": "staged-liver train pool extension (Antwerp Take set)",
+   "cohorts": {
+    "GSE135251": 216,
+    "GSE167523": 98
+   },
+   "deferred": "GSE130970 (entrez->symbol map + title join pending)",
+   "revision": "freeze-15: + GSE130970 (78 biopsies, F0=25/F1=28/F2=9/F3=14/F4=2; entrez->symbol via eutils cache); GSE126848 BLOCKED (counts keyed by numeric patient ids absent from SOFT; order-matching refused \u2014 needs paper sample sheet)"
+  },
+  "n_items": 1196,
+  "tasks": [
+   "MB-1201",
+   "MB-1202",
+   "MB-1205",
+   "MB-1206",
+   "MB-1211",
+   "MB-1212",
+   "MB-1215",
+   "MB-1221"
+  ],
+  "n_samples": 392
+ },
+ "MB-20xx_liver_test.jsonl.gz": {
+  "meta": {
+   "n_records": 11653,
+   "seed": 20260929,
+   "built": "2026-09-29",
+   "builder": "EPos+Gubra frozen test",
+   "genes_from_train": true,
+   "epos_sha": "53cba3a3e00ba6e3",
+   "gubra_sha": "c5d31a65ef88e120"
+  },
+  "n_items": 11653,
+  "tasks": [
+   "MB-2001",
+   "MB-2002",
+   "MB-2003",
+   "MB-2005",
+   "MB-2006"
+  ],
+  "n_samples": 11149
+ },
+ "MB-30xx_dnam_test.jsonl.gz": {
+  "meta": {
+   "n_records": 19,
+   "seed": 20260929,
+   "built": "2026-09-30",
+   "builder": "GSE48325 held-out 20% (split rule above)"
+  },
+  "n_items": 19,
+  "tasks": [
+   "MB-3001",
+   "MB-3002",
+   "MB-3005"
+  ],
+  "n_samples": 10
+ },
+ "MB-30xx_dnam_train.jsonl.gz": {
+  "meta": {
+   "n_records": 73,
+   "seed": 20260929,
+   "built": "2026-09-30",
+   "builder": "GSE48325 450K beta values, detection-filtered",
+   "n_cpg_single": 150,
+   "split": "80/20 by sample, subject ids unavailable"
+  },
+  "n_items": 73,
+  "tasks": [
+   "MB-3001",
+   "MB-3002",
+   "MB-3005"
+  ],
+  "n_samples": 36
+ },
+ "MB-40xx_geo_kshot2_balanced_test.jsonl.gz": {
+  "meta": {
+   "n_records": 504,
+   "k": 2,
+   "strategy": "balanced",
+   "builder": "BDH-CQ-inspired demonstration conditioning",
+   "seed": 20260929
+  },
+  "n_items": 504,
+  "tasks": [
+   "MB-4001",
+   "MB-4002",
+   "MB-4005"
+  ],
+  "n_samples": 168
+ },
+ "MB-40xx_geo_kshot4_balanced_test.jsonl.gz": {
+  "meta": {
+   "n_records": 504,
+   "k": 4,
+   "strategy": "balanced",
+   "builder": "BDH-CQ-inspired demonstration conditioning",
+   "seed": 20260929
+  },
+  "n_items": 504,
+  "tasks": [
+   "MB-4001",
+   "MB-4002",
+   "MB-4005"
+  ],
+  "n_samples": 168
+ },
+ "MB-40xx_geo_kshot4_random_test.jsonl.gz": {
+  "meta": {
+   "n_records": 504,
+   "k": 4,
+   "strategy": "random",
+   "builder": "BDH-CQ-inspired demonstration conditioning",
+   "seed": 20260929
+  },
+  "n_items": 504,
+  "tasks": [
+   "MB-4001",
+   "MB-4002",
+   "MB-4005"
+  ],
+  "n_samples": 168
+ },
+ "MB-40xx_geo_kshot8_balanced_test.jsonl.gz": {
+  "meta": {
+   "n_records": 504,
+   "k": 8,
+   "strategy": "balanced",
+   "builder": "BDH-CQ-inspired demonstration conditioning",
+   "seed": 20260929
+  },
+  "n_items": 504,
+  "tasks": [
+   "MB-4001",
+   "MB-4002",
+   "MB-4005"
+  ],
+  "n_samples": 168
+ },
+ "MB-40xx_geo_test.jsonl.gz": {
+  "meta": {
+   "n_records": 504,
+   "seed": 20260929,
+   "built": "2026-09-29",
+   "builder": "geometric v2 EPos"
+  },
+  "n_items": 504,
+  "tasks": [
+   "MB-4001",
+   "MB-4002",
+   "MB-4005"
+  ],
+  "n_samples": 168
+ },
+ "MB-40xx_geo_train.jsonl.gz": {
+  "meta": {
+   "n_records": 405,
+   "seed": 20260929,
+   "built": "2026-09-29",
+   "builder": "geometric v2: 15 modules, continuous scores, resolution 1.5"
+  },
+  "n_items": 405,
+  "tasks": [
+   "MB-4001",
+   "MB-4002",
+   "MB-4005"
+  ],
+  "n_samples": 135
+ },
+ "MB-61xx_msigdb_train.jsonl.gz": {
+  "meta": {
+   "n_records": 2701,
+   "seed": 20260929,
+   "built": "2026-09-29",
+   "builder": "msigdb c2",
+   "sha": "c66f2fc19421abb7"
+  },
+  "n_items": 2701,
+  "tasks": [
+   "MB-6101"
+  ],
+  "n_samples": 1
+ },
+ "MB-62xx_drugs_train.jsonl.gz": {
+  "meta": {
+   "n_records": 30000,
+   "seed": 20260929,
+   "built": "2026-09-29",
+   "builder": "drugbank interactions",
+   "sha": "08af778126a4f22a"
+  },
+  "n_items": 30000,
+  "tasks": [
+   "MB-6201"
+  ],
+  "n_samples": 1
+ },
+ "MB-63xx_drugcentral_affinity_train.jsonl.gz": {
+  "meta": {
+   "n_records": 39632,
+   "seed": 20260929,
+   "built": "2026-10-01",
+   "builder": "DrugCentral ACT_VALUE, per-gene split (pipe-lists exploded, single symbols only)",
+   "fix": "v2: DrugCentral multi-target pipe-join rows split per gene; decoys single-symbol"
+  },
+  "n_items": 39632,
+  "tasks": [
+   "MB-6301"
+  ],
+  "n_samples": 1
+ },
+ "MB-70xx_dge_direction_train.jsonl.gz": {
+  "meta": {
+   "n_records": 8088,
+   "seed": 20260929,
+   "built": "2026-09-29",
+   "builder": "t1_ranked_logFC named-gene variant",
+   "sha": "4d1e010634b9503d"
+  },
+  "n_items": 8088,
+  "tasks": [
+   "MB-7001"
+  ],
+  "n_samples": 1
+ },
+ "MB-85xx_progression_test.jsonl.gz": {
+  "meta": {
+   "n_records": 104,
+   "seed": 20260929,
+   "built": "2026-10-18",
+   "builder": "GSE185051 liver-biopsy progression test (C3 addendum)",
+   "fibrosis_map": {
+    "L01": "0",
+    "L02": "0",
+    "L03": "1",
+    "L04": "0",
+    "L05": "2",
+    "L06": "2",
+    "L07": "2",
+    "L09": "0",
+    "L10": "1",
+    "L11": "0",
+    "L12": "0",
+    "L13": "1",
+    "L14": "1",
+    "L15": "1",
+    "L16": "1",
+    "L17": "1",
+    "L18": "1",
+    "L19": "2",
+    "L20": "1",
+    "L21": "1",
+    "L22": "1",
+    "L23": "1",
+    "L24": "1",
+    "L25": "1",
+    "L26": "1",
+    "L27": "1",
+    "L28": "1",
+    "L29": "1",
+    "L30": "1",
+    "L31": "1",
+    "L32": "1",
+    "L33": "1",
+    "L34": "1",
+    "L35": "1",
+    "L36": "1",
+    "L37": "1",
+    "L38": "1",
+    "L39": "1",
+    "L40": "1",
+    "L41": "1",
+    "L42": "1",
+    "L43": "1",
+    "L44": "1",
+    "L45": "1",
+    "L46": "3",
+    "L47": "3",
+    "L48": "1",
+    "L49": "3",
+    "L50": "1",
+    "L51": "3",
+    "L52": "3",
+    "L53": "1"
+   },
+   "panel_rule": "top-200 MAD genes, label-free, internal",
+   "notes": "No paired-biopsy longitudinal data found in masld-revision. Progression inferred from fibrosis stage distribution (F0-F2 stable, F3-F4 progressive)."
+  },
+  "n_items": 104,
+  "tasks": [
+   "MB-8501",
+   "MB-8505"
+  ],
+  "n_samples": 52
+ },
+ "MB-86xx_bloodproxy_test.jsonl.gz": {
+  "meta": {
+   "n_records": 57,
+   "seed": 20260929,
+   "built": "2026-10-15",
+   "builder": "GSE267032 WBC blood-proxy frozen test (C3 addendum)",
+   "grades": {
+    "Blood_patient_1": "1_low",
+    "Blood_patient_10": "2_medium",
+    "Blood_patient_11": "2_medium",
+    "Blood_patient_12": "3_high",
+    "Blood_patient_13": "3_high",
+    "Blood_patient_14": "2_medium",
+    "Blood_patient_15": "3_high",
+    "Blood_patient_16": "1_low",
+    "Blood_patient_17": "3_high",
+    "Blood_patient_18": "2_medium",
+    "Blood_patient_19": "1_low",
+    "Blood_patient_2": "2_medium",
+    "Blood_patient_20": "1_low",
+    "Blood_patient_21": "1_low",
+    "Blood_patient_3": "1_low",
+    "Blood_patient_4": "2_medium",
+    "Blood_patient_5": "1_low",
+    "Blood_patient_6": "3_high",
+    "Blood_patient_7": "3_high",
+    "Blood_patient_8": "1_low",
+    "Blood_patient_9": "3_high"
+   },
+   "panel_rule": "top-200 MAD genes, label-free, internal"
+  },
+  "n_items": 57,
+  "tasks": [
+   "MB-8601",
+   "MB-8602",
+   "MB-8605"
+  ],
+  "n_samples": 21
+ },
+ "MB-87xx_liverplasma_test.jsonl.gz": {
+  "meta": {
+   "n_records": 422,
+   "seed": 20260929,
+   "built": "2026-10-18",
+   "builder": "MSV000094959 liver\u2192plasma corpus (C3/F5 work)",
+   "studies": [
+    "Plasma_liver2_Report_Protein_Quant_Pivot",
+    "Souria72_Plasma_DirectDIA_Protein_Quant_Pivot",
+    "Lumos72_Biognosys_Protein_Quant_Pivot"
+   ],
+   "n_samples": 216,
+   "n_proteins": 200,
+   "tasks": {
+    "MB-8701": {
+     "type": "classification",
+     "description": "Which plasma protein panel was used?",
+     "n_records": 206,
+     "classes": [
+      "Plasma_liver2",
+      "Souria72",
+      "Lumos72"
+     ]
+    },
+    "MB-8705": {
+     "type": "regression",
+     "description": "Estimate plasma protein level (0-10 scale)",
+     "n_records": 206
+    }
+   },
+   "revision": "freeze-11: MB-8705 rebuilt as masked-protein z regression (freeze-10 target saturated: all golds '10.0'); per-protein log1p+z within study (per-sample z would make the masked value arithmetic); MB-8701 records carried verbatim"
+  },
+  "n_items": 422,
+  "tasks": [
+   "MB-8701",
+   "MB-8705"
+  ],
+  "n_samples": 211
+ },
+ "MB-88xx_drugseq_train.jsonl.gz": {
+  "meta": {
+   "n_records": 992,
+   "seed": 20260929,
+   "built": "2026-10-18",
+   "builder": "E-MTAB-15601 DRUG-seq HepG2 compound TRAIN corpus (C3 transfer)",
+   "design": "top-200 MAD genes, per-sample log1p+z; 40 compounds x 12 subsample for 8811/8812-yes; all DMSO for 8812-no; frozen PHH MB-8801 is the transfer test"
+  },
+  "n_items": 992,
+  "tasks": [
+   "MB-8811",
+   "MB-8812"
+  ],
+  "n_samples": 512
+ },
+ "MB-88xx_perturb_test.jsonl.gz": {
+  "meta": {
+   "n_records": 30,
+   "seed": 20260929,
+   "built": "2026-10-18",
+   "builder": "GSE247407 PHH FFA perturbation test (C3 addendum MB-88xx)",
+   "design": "sample=donor prep (5 groups x 6 cultures) so grouped CV blocks donor leakage; panel top-200 MAD genes; per-sample log1p+z; multi-compound extension = HepG2 DRUG-seq (E-MTAB-15601, identified not pulled)"
+  },
+  "n_items": 30,
+  "tasks": [
+   "MB-8801"
+  ],
+  "n_samples": 5
+ },
+ "MB-89xx_plasmacf_amcvar_test.jsonl.gz": {
+  "meta": {
+   "n_records": 324,
+   "seed": 20260929,
+   "built": "2026-10-29",
+   "builder": "S-BSST1614 plasma cfRNA AMC-gold variant pair (Option C)",
+   "join": "112/112 -> AMC-staged subset",
+   "uza_amc_kappa": 0.384,
+   "note": "prompt strings identical to the 89xx anchor items for shared samples",
+   "fibrosis_counts": {
+    "1": 33,
+    "3": 17,
+    "2": 28,
+    "4": 18,
+    "0": 12
+   },
+   "sources": {
+    "htseq_cohort1.txt": "277ac36e11bd2cd3",
+    "htseq_cohort2.txt": "675197711db28a4f",
+    "annotation_cohort1.csv": "36b40deaf12fcc56",
+    "annotation_cohort2.csv": "e8393e4a058985b4"
+   }
+  },
+  "n_items": 324,
+  "tasks": [
+   "MB-8921",
+   "MB-8922",
+   "MB-8925"
+  ],
+  "n_samples": 108
+ },
+ "MB-89xx_plasmacf_ext_test.jsonl.gz": {
+  "meta": {
+   "n_records": 537,
+   "seed": 20260929,
+   "built": "2026-10-29",
+   "builder": "S-BSST1614 plasma cfRNA external holdout",
+   "join": "821/821 -> NAFLD-etiology dedupe",
+   "batch_flag": "clean",
+   "fibrosis_counts": {
+    "0": 35,
+    "4": 60,
+    "2": 34,
+    "3": 24,
+    "1": 26
+   },
+   "bps_subpanel": 42,
+   "sources": {
+    "htseq_cohort1.txt": "277ac36e11bd2cd3",
+    "htseq_cohort2.txt": "675197711db28a4f",
+    "annotation_cohort1.csv": "36b40deaf12fcc56",
+    "annotation_cohort2.csv": "e8393e4a058985b4"
+   }
+  },
+  "n_items": 537,
+  "tasks": [
+   "MB-8911",
+   "MB-8912",
+   "MB-8915"
+  ],
+  "n_samples": 179
+ },
+ "MB-89xx_plasmacf_test.jsonl.gz": {
+  "meta": {
+   "n_records": 336,
+   "seed": 20260929,
+   "built": "2026-10-29",
+   "builder": "S-BSST1614 plasma cfRNA biopsy-anchored test",
+   "join": "112/112",
+   "uza_amc_kappa": 0.384,
+   "amendment": "Option C (2026-10-29): UZA anchor all 112, kappa fallback lifted",
+   "fibrosis_counts": {
+    "0": 34,
+    "3": 15,
+    "1": 22,
+    "2": 24,
+    "4": 17
+   },
+   "sources": {
+    "htseq_cohort1.txt": "277ac36e11bd2cd3",
+    "htseq_cohort2.txt": "675197711db28a4f",
+    "annotation_cohort1.csv": "36b40deaf12fcc56",
+    "annotation_cohort2.csv": "e8393e4a058985b4"
+   }
+  },
+  "n_items": 336,
+  "tasks": [
+   "MB-8901",
+   "MB-8902",
+   "MB-8905"
+  ],
+  "n_samples": 112
+ },
+ "MB-8xxx_fujiwara_train.jsonl.gz": {
+  "meta": {
+   "n_records": 204,
+   "seed": 20260929,
+   "built": "2026-09-29",
+   "builder": "fujiwara TU+HU+TH",
+   "sha": "25661ece8f2aa187",
+   "train_n": 51
+  },
+  "n_items": 204,
+  "tasks": [
+   "MB-8001",
+   "MB-8002",
+   "MB-8005",
+   "MB-8006"
+  ],
+  "n_samples": 51
+ },
+ "MB-9xxx_fujiwara_KU_test.jsonl.gz": {
+  "meta": {
+   "n_records": 224,
+   "seed": 20260929,
+   "built": "2026-09-29",
+   "builder": "Fujiwara KU internal test (cohort-shift check)",
+   "train_side": "TU+HU+TH (MB-8xxx)",
+   "n_ku_staged": 56
+  },
+  "n_items": 224,
+  "tasks": [
+   "MB-9001",
+   "MB-9002",
+   "MB-9005",
+   "MB-9006"
+  ],
+  "n_samples": 56
+ }
+}

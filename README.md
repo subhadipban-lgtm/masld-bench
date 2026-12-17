@@ -146,3 +146,42 @@ export MASLD_REVISION_DIR=/path/to/private/manuscript-package
 
 Legacy scripts remain only as historical artifacts with warnings in
 `scripts/README.md`; they are not the default scoring path.
+
+## Benchmark construction and leakage audit
+
+Two documents specify how the frozen corpora were built and what the partition audit
+found. Their numbers are generated from the corpora, not hand-entered.
+
+| Document | Contents |
+|---|---|
+| `docs/DESIGN_MATRIX.md` | one row per data family: source, partition unit, ground-truth field, answer space, measured prompt-length range |
+| `docs/LEAKAGE_AUDIT.md` | per-task audit: measured sample overlap, positional priors, class imbalance, duplicate items, what the audit excludes |
+| `results/tables/leakage_audit.tsv` | the audit as 79 task rows and 18 columns |
+| `results/tables/prompt_audit.tsv` | per-task item counts, token lengths, answer balance, identifier and label exposure |
+| `results/tables/partition_check.tsv` | sample keys shared between corpus files |
+| `results/tables/balanced_metrics.csv` | per-model/task accuracy beside its constant-predictor baseline, with balanced accuracy and MCC |
+
+Accuracy is not reported alone for any two-class task: the constant-predictor
+baseline, balanced accuracy, and MCC travel with it. On the imbalanced tasks the
+mean balanced accuracy is 0.507 and mean MCC 0.020, so raw accuracy there reflects
+the majority class rather than model skill.
+
+A candidate freeze with duplicate items removed and pairwise presentation order
+balanced is produced by `scripts/repair_corpora.py` and re-audited by
+`scripts/prompt_audit.py`. It changes prompt text and item counts, so adopting it is
+a version bump.
+
+Regenerate with:
+
+```bash
+python3 scripts/prompt_audit.py       --prompts "$MASLD_PROMPTS" --out results/tables
+python3 scripts/partition_check.py    --prompts "$MASLD_PROMPTS" --out results/tables/partition_check.tsv
+python3 scripts/make_leakage_audit.py --audit   results/tables/prompt_audit.tsv \
+                                      --overlap results/tables/partition_check.tsv \
+                                      --out     results/tables/leakage_audit.tsv
+```
+
+`scripts/prompt_audit.py` requires `tiktoken`. Pairwise presentation order follows data
+order in this freeze, so `scripts/balance_pairwise_positions.py --report` measures the
+resulting positional prior; the same script re-renders balanced variants for a future
+freeze without changing record schema or sample keys.

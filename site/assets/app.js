@@ -197,9 +197,19 @@ function render() {
   if (note) {
     var d = taskDef(data);
     var extra = (state.task === "MB-2003") ? " " + data.meta.pairwise_note : "";
-    var maj = (state.task === "MB-2001") ? " Majority baseline: 107/163 = 0.656."
-            : (state.task === "MB-2002") ? " Majority baseline: 43/163 = 0.264; uniform-choice chance = 0.200."
-            : "";
+    var maj = "";
+    if (state.task === "MB-2001") maj = " Majority baseline: 107/163 = 0.656.";
+    else if (state.task === "MB-2002") maj = " Majority baseline: 43/163 = 0.264; uniform-choice chance = 0.200.";
+    else if (state.task === "MB-2003") {
+      var byMan = d.majority_by_manifest || {};
+      if (state.manifest !== "all" && byMan[state.manifest]) {
+        maj = " Constant-answer baseline on this manifest: always-A = " + byMan[state.manifest].toFixed(3) + ".";
+      } else {
+        maj = " Constant-answer baseline (always-A): M1 = " + (byMan["pairwise_manifest_1"] || 0).toFixed(3) +
+              ", M2 = " + (byMan["pairwise_manifest_2"] || 0).toFixed(3) +
+              ", M3 = " + (byMan["pairwise_manifest_3"] || 0).toFixed(3) + ".";
+      }
+    }
     note.textContent = (d.name || state.task) + "." + maj + extra;
   }
 }

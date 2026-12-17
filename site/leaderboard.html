@@ -68,7 +68,8 @@
     <span class="mono">v2026.11.10-eligible.1</span>. Source of these numbers:
     <span class="mono">results/eligible/tissue_eligible_summary.tsv</span> and
     <span class="mono">results/eligible/tissue_eligible_ranks.tsv</span> (17-model eligible roster).
-    Majority baselines: MB-2001 107/163 = 0.656; MB-2002 43/163 = 0.264 vs uniform-choice 0.200.</p>
+    Majority baselines: MB-2001 107/163 = 0.656; MB-2002 43/163 = 0.264 vs uniform-choice 0.200;
+    MB-2003 always-A 0.547 on manifest 1 (300 shared items), 0.500 on manifest 2, 0.527 on manifest 3.</p>
   </div>
 
   <div class="card">
@@ -76,8 +77,9 @@
     <ul>
       <li><b>Aggregate metrics only.</b> No subject-level data, prompts, or predictions are distributed on this page.</li>
       <li><b>Exposed checkpoints are not eligible.</b> Qwen3-0.6B v6, Qwen3-1.7B v6 and Qwen3-8B v7 saw the MB-12xx training pool overlapping the test split and are excluded from ranking; their cells appear in the release as diagnostics only.</li>
-      <li><b>MB-2003 is not a single leaderboard.</b> Pairwise results are reported per item manifest; do not compare across manifests.</li>
+      <li><b>MB-2003 is not a single leaderboard.</b> Pairwise results are reported per item manifest; do not compare across manifests. In the released freeze the presentation order of the two patients follows data order, so a constant answer has a measured baseline (always-A = 0.547 on manifest 1); a repaired, order-balanced candidate freeze exists but is not yet adopted.</li>
       <li><b>Non-significance is not equivalence.</b> Absence of a detectable difference is not evidence of no difference.</li>
+      <li><b>Construction and leakage audit.</b> A per-task audit of the frozen corpora (identifier exposure, label assertion, duplicate items, class balance, token budget) is published with the release: <a href="https://github.com/subhadipban-lgtm/masld-bench/blob/main/docs/LEAKAGE_AUDIT.md">docs/LEAKAGE_AUDIT.md</a> and <a href="https://github.com/subhadipban-lgtm/masld-bench/blob/main/docs/DESIGN_MATRIX.md">docs/DESIGN_MATRIX.md</a>.</li>
     </ul>
   </div>
 

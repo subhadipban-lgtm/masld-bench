@@ -30,7 +30,12 @@
     "metric": "accuracy",
     "majority": null,
     "chance": null,
-    "n": null
+    "n": null,
+    "majority_by_manifest": {
+     "pairwise_manifest_1": 0.547,
+     "pairwise_manifest_2": 0.5,
+     "pairwise_manifest_3": 0.527
+    }
    },
    "MB-2005": {
     "name": "Fibrosis-stage regression (0\u20134)",
@@ -49,7 +54,7 @@
     "n": 163
    }
   },
-  "pairwise_note": "MB-2003 item sets differ per model family (14 models on 300 shared items; DeepSeek and Nemotron on 258 in-corpus items; Gemini 2.5 Pro on 414 items). Cells are not comparable across the three manifest groups.",
+  "pairwise_note": "MB-2003 item sets differ per model family (14 models on 300 shared items; DeepSeek and Nemotron on 258 in-corpus items; Gemini 2.5 Pro on 414 items). Cells are not comparable across the three manifest groups. Presentation order follows data order in the released freeze, so a constant answer has a measured baseline per manifest: always-A scores 0.547 (manifest 1), 0.500 (manifest 2), 0.527 (manifest 3).",
   "correction_note": "Qwen3-0.6B v6, Qwen3-1.7B v6 and Qwen3-8B v7 were trained on mixtures containing the GSE135251 test split and are excluded from the primary roster; they appear below as exposed-data diagnostics only."
  },
  "eligible": [
