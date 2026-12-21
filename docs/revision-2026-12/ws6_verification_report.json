@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-16T14:28:39+00:00",
+ "generated_utc": "2026-12-21T10:55:37+00:00",
  "run_directory": "<workspace>",
  "run_started_local": "2026-12-14T17:06:55",
  "n_checks": 5,
- "n_passed": 5,
- "all_passed": true,
+ "n_passed": 4,
+ "all_passed": false,
  "checks": [
   {
    "check": "no v6/v7 checkpoint in primary tissue tables, summaries, new archives or figures",
@@ -711,7 +711,7 @@
       5280,
       2220
      ],
-     "pdf_bytes": 44463,
+     "pdf_bytes": 44469,
      "pdf_header_ok": true,
      "n_text_boxes": 71,
      "text_text_overlaps": [],
@@ -721,7 +721,7 @@
   },
   {
    "check": "guardrails: frozen inputs unchanged, nothing written outside the run directory, one seed, API gate closed, exemplars disjoint",
-   "passed": true,
+   "passed": false,
    "corpus_index.json": {
     "files": 26,
     "changed_since_inventory": []
@@ -732,11 +732,42 @@
    },
    "production_parser_unchanged": true,
    "release_checkout": {
-    "head": "a11d7f6",
-    "clean": true,
-    "head_reason": "revision: aligned-arm figure published, report refreshed"
+    "head": "be8c674",
+    "clean": false,
+    "head_reason": "figure label fixes: reference labels, exposed checkpoints named, Figure 6 reworded"
    },
-   "files_written_outside_run_dir_since_start": [],
+   "files_written_outside_run_dir_since_start": [
+    "masld-llm/.venv-stats/pyvenv.cfg",
+    "masld-llm/.venv-stats/bin/pymupdf",
+    "masld-llm/.venv-stats/bin/pyftsubset",
+    "masld-llm/.venv-stats/bin/Activate.ps1",
+    "masld-llm/.venv-stats/bin/pip3.15",
+    "masld-llm/.venv-stats/bin/ttx",
+    "masld-llm/.venv-stats/bin/pip3",
+    "masld-llm/.venv-stats/bin/activate.fish",
+    "masld-llm/.venv-stats/bin/fonttools",
+    "masld-llm/.venv-stats/bin/idna",
+    "masld-llm/.venv-stats/bin/f2py",
+    "masld-llm/.venv-stats/bin/pip",
+    "masld-llm/.venv-stats/bin/activate",
+    "masld-llm/.venv-stats/bin/normalizer",
+    "masld-llm/.venv-stats/bin/numpy-config",
+    "masld-llm/.venv-stats/bin/pyftmerge",
+    "masld-llm/.venv-stats/bin/activate.csh",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/pylab.py",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/pymupdf-1.28.2.dist-info/RECORD",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/pymupdf-1.28.2.dist-info/WHEEL",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/pymupdf-1.28.2.dist-info/entry_points.txt",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/pymupdf-1.28.2.dist-info/README.md",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/pymupdf-1.28.2.dist-info/COPYING",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/pymupdf-1.28.2.dist-info/REQUESTED",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/pymupdf-1.28.2.dist-info/INSTALLER",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/pymupdf-1.28.2.dist-info/METADATA",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/packaging/tags.py",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/packaging/_musllinux.py",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/packaging/dependency_groups.py",
+    "masld-llm/.venv-stats/lib/python3.15/site-packages/packaging/metadata.py"
+   ],
    "files_written_by_other_processes": [
     "masld-llm/logs/autopilot_stderr.log"
    ],
